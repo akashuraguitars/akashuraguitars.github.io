@@ -105,7 +105,7 @@
             <p id="brand-slogan" class="w-full text-center text-[9px] md:text-xs text-red-400 font-light uppercase mt-1 tracking-[0.26em] md:tracking-[0.43em] whitespace-nowrap pl-[0.26em] md:pl-[0.43em]">Built for Your Own Sound</p>
             <div id="mode-switcher" class="mt-3 flex items-center justify-center gap-2" aria-label="Website mode">
                 <a id="ukiyo-mode-link" class="mode-link" href="https://akashuraguitars.github.io/light/index.html">Ukiyo-e</a>
-                <a id="shura-mode-link" class="mode-link" href="https://akashuraguitars.github.io/index.html">Shura</a>
+                <a id="shura-mode-link" class="mode-link" href="https://akashuraguitars.github.io/shura.html">Shura</a>
                 <a class="mode-link active" href="english.html" aria-current="page">English</a>
             </div>
         </div>
@@ -238,7 +238,7 @@
             return `${baseUrl}${page}${location.search}${location.hash}`;
         }
         if (ukiyoModeLink) ukiyoModeLink.href = preserveModeLocation(location.hostname === 'localhost' ? 'http://localhost:4188/' : 'https://akashuraguitars.github.io/light/');
-        if (shuraModeLink) shuraModeLink.href = `index.html${location.search}${location.hash}`;
+        if (shuraModeLink) shuraModeLink.href = `https://akashuraguitars.github.io/shura.html${location.search}${location.hash}`;
         const fallbackProductFamilies = [
             {
                 name: '电吉他',
