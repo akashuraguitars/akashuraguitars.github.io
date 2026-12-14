@@ -1,4 +1,4 @@
-﻿﻿<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -8,7 +8,7 @@
     <meta name="keywords" content="Akashura Guitars, electric guitars, AKASHURA SERIES, YAKSHA SERIES, ASCETIC PATH, KARMIC INFERNO, HEAVENSCORCH, SILENT NIRVANA, VEILED MOON">
     <link rel="canonical" href="https://akashuraguitars.github.io/english.html">
     <link rel="alternate" hreflang="en" href="https://akashuraguitars.github.io/english.html">
-    <link rel="alternate" hreflang="zh-Hant" href="https://akashuraguitars.github.io/light/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://akashuraguitars.github.io/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Akashura Guitars | Modern Electric Guitars">
     <meta property="og:description" content="Akashura Guitars builds modern electric guitars with a bold Shura identity. Explore YAKSHA and AKASHURA series, finishes and specifications.">
@@ -104,7 +104,7 @@
             <h1 id="brand-title" class="text-4xl md:text-5xl font-extrabold tracking-widest text-white uppercase hidden">Akashura Guitars</h1>
             <p id="brand-slogan" class="w-full text-center text-[9px] md:text-xs text-red-400 font-light uppercase mt-1 tracking-[0.26em] md:tracking-[0.43em] whitespace-nowrap pl-[0.26em] md:pl-[0.43em]">Built for Your Own Sound</p>
             <div id="mode-switcher" class="mt-3 flex items-center justify-center gap-2" aria-label="Website mode">
-                <a id="ukiyo-mode-link" class="mode-link" href="https://akashuraguitars.github.io/light/index.html">Ukiyo-e</a>
+                <a id="ukiyo-mode-link" class="mode-link" href="https://akashuraguitars.github.io/">Ukiyo-e</a>
                 <a id="shura-mode-link" class="mode-link" href="https://akashuraguitars.github.io/shura.html">Shura</a>
                 <a class="mode-link active" href="english.html" aria-current="page">English</a>
             </div>
@@ -237,7 +237,7 @@
             const page = location.pathname.toLowerCase().endsWith('/detail.html') ? 'detail.html' : 'index.html';
             return `${baseUrl}${page}${location.search}${location.hash}`;
         }
-        if (ukiyoModeLink) ukiyoModeLink.href = preserveModeLocation(location.hostname === 'localhost' ? 'http://localhost:4188/' : 'https://akashuraguitars.github.io/light/');
+        if (ukiyoModeLink) ukiyoModeLink.href = preserveModeLocation(location.hostname === 'localhost' ? 'http://localhost:4188/' : 'https://akashuraguitars.github.io/');
         if (shuraModeLink) shuraModeLink.href = `https://akashuraguitars.github.io/shura.html${location.search}${location.hash}`;
         const fallbackProductFamilies = [
             {
@@ -1469,3 +1469,4 @@
     <script src="english-i18n.js?v=20261214-2"></script>
 </body>
 </html>
+

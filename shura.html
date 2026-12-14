@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-Hans">
 <head>
     <meta charset="UTF-8">
@@ -202,7 +202,7 @@
             const page = location.pathname.toLowerCase().endsWith('/detail.html') ? 'detail.html' : 'index.html';
             return `${baseUrl}${page}${location.search}${location.hash}`;
         }
-        if (ukiyoModeLink) ukiyoModeLink.href = preserveModeLocation(location.hostname === 'localhost' ? 'http://localhost:4188/' : 'https://akashuraguitars.github.io/light/');
+        if (ukiyoModeLink) ukiyoModeLink.href = preserveModeLocation(location.hostname === 'localhost' ? 'http://localhost:4188/' : 'https://akashuraguitars.github.io/');
         if (englishModeLink) englishModeLink.href = `https://akashuraguitars.github.io/english.html${location.search}${location.hash}`;
         const fallbackProductFamilies = [
             {
@@ -1433,4 +1433,5 @@
     </script>
 </body>
 </html>
+
 
