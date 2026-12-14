@@ -181,7 +181,7 @@
         }
         const shuraModeLink = document.getElementById('shura-mode-link');
         const englishModeLink = document.getElementById('english-mode-link');
-        if (shuraModeLink) shuraModeLink.href = preserveModeLocation(location.hostname === 'localhost' ? 'http://localhost:4177/' : 'https://akashuraguitars.github.io/shura-detail.html');
+        if (shuraModeLink) shuraModeLink.href = `https://akashuraguitars.github.io/shura-detail.html${location.search}${location.hash}`;
         if (englishModeLink) englishModeLink.href = `https://akashuraguitars.github.io/detail-en.html${location.search}${location.hash}`;
 
         async function syncNav() {
