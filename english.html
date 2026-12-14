@@ -990,7 +990,7 @@
                     ${filtered.map(s => `
                         <div onclick="renderSubSeries('${s.sys.id}')" class="bg-black/85 p-4 shadow-lg cursor-pointer hover:scale-105 transition text-center border border-white/10">
                             <div class="aspect-[16/9] bg-black overflow-hidden mb-4 border border-red-950/40">
-                                <img src="${getImageUrl(s.fields)}" class="w-full h-full object-contain object-center">
+                                <img src="${getImageUrl(s.fields)}" class="w-full h-full object-contain object-center" alt="${escapeText(officialSeriesName(s.fields.series) || 'Akashura guitar series')}">
                             </div>
                             <h2 class="text-xl font-bold uppercase text-red-600">${officialSeriesName(s.fields.series) || '未命名系列'}</h2>
                         </div>
@@ -1012,7 +1012,7 @@
                 view.innerHTML = filtered.map(ss => `
                     <div onclick="renderProducts('${ss.sys.id}')" class="bg-black/85 p-4 shadow-lg cursor-pointer hover:scale-105 transition text-center border border-white/10">
                         <div class="aspect-[16/9] bg-black overflow-hidden mb-4 border border-red-950/40">
-                            <img src="${getImageUrl(ss.fields)}" class="w-full h-full object-contain object-center">
+                            <img src="${getImageUrl(ss.fields)}" class="w-full h-full object-contain object-center" alt="${escapeText(officialSubseriesName(ss.fields.name || ss.fields.subseriesName, parentName))}">
                         </div>
                         <h2 class="text-xl font-bold uppercase text-red-600">${officialSubseriesName(ss.fields.name || ss.fields.subseriesName, parentName)}</h2>
                     </div>
@@ -1032,7 +1032,7 @@
                 view.innerHTML = filtered.map(g => `
                     <a href="detail-en.html?id=${g.sys.id}" class="bg-black/85 p-4 shadow-lg hover:scale-105 transition block border border-white/10">
                         <div class="aspect-[16/9] bg-white overflow-hidden mb-4 border border-red-950/40">
-                            <img src="${getImageUrl(g.fields)}" class="w-full h-full object-contain object-center">
+                            <img src="${getImageUrl(g.fields)}" class="w-full h-full object-contain object-center" alt="${escapeText(g.fields.title || 'Akashura electric guitar')}">
                         </div>
                         <h2 class="font-bold text-lg uppercase text-red-600">${g.fields.title || '未命名琴款'}</h2>
                     </a>
