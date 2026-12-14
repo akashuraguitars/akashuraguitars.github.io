@@ -1,0 +1,1471 @@
+﻿﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akashura Guitars | Modern Guitars Forged in Shura</title>
+    <meta name="description" content="AKASHURA brings mythic character, modern playability and unmistakable stage identity into electric guitars. Explore the AKASHURA and YAKSHA series.">
+    <meta name="keywords" content="Akashura Guitars, electric guitars, AKASHURA SERIES, YAKSHA SERIES, ASCETIC PATH, KARMIC INFERNO, HEAVENSCORCH, SILENT NIRVANA, VEILED MOON">
+    <link rel="canonical" href="https://akashuraguitars.github.io/english.html">
+    <link rel="alternate" hreflang="en" href="https://akashuraguitars.github.io/english.html">
+    <link rel="alternate" hreflang="zh-Hant" href="https://akashuraguitars.github.io/light/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Akashura Guitars | Modern Electric Guitars">
+    <meta property="og:description" content="Akashura Guitars builds modern electric guitars with a bold Shura identity. Explore YAKSHA and AKASHURA series, finishes and specifications.">
+    <meta property="og:url" content="https://akashuraguitars.github.io/english.html">
+    <meta property="og:image" content="https://akashuraguitars.github.io/assets/shura-site-bg.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Akashura Guitars | Modern Electric Guitars">
+    <meta name="twitter:description" content="Explore YAKSHA and AKASHURA modern electric guitar series, finishes and specifications.">
+    <meta name="twitter:image" content="https://akashuraguitars.github.io/assets/shura-site-bg.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Akashura Guitars",
+      "url": "https://akashuraguitars.github.io/english.html",
+      "logo": "https://akashuraguitars.github.io/logo-formal.png",
+      "sameAs": [
+        "https://www.facebook.com/akashura",
+        "https://www.instagram.com/akashura"
+      ]
+    }
+    </script>
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=6">
+    <link rel="shortcut icon" href="favicon.ico?v=6">
+    <link rel="apple-touch-icon" href="assets/favicon-192.png?v=6">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/contentful@latest/dist/contentful.browser.min.js"></script>
+    <style>
+        html,
+        body {
+            overflow-x: hidden;
+        }
+        .mode-link {
+            min-width: 88px;
+            padding: 8px 12px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            color: rgba(255, 255, 255, 0.78);
+            background: rgba(255, 255, 255, 0.04);
+            font-size: 10px;
+            letter-spacing: 0.18em;
+            text-align: center;
+            text-transform: uppercase;
+        }
+        .mode-link.active {
+            color: #fff;
+            background: #b91c1c;
+            border-color: #dc2626;
+        }
+    </style>
+</head>
+<body class="bg-black text-white bg-[url('bgrond.jpg')] bg-fixed bg-cover bg-center">
+
+    <!-- 导航列 -->
+    <nav class="bg-black text-white p-2 md:p-5 sticky top-0 z-50">
+        <div class="w-full px-1 flex flex-wrap justify-center items-center gap-x-2 md:gap-x-8 text-[9px] md:text-sm uppercase font-light">
+            <ul class="flex items-center text-[9px] md:text-sm uppercase font-light" style="gap: clamp(0.25rem, 3vw, 2rem);">
+                <li class="relative">
+                    <a href="english.html" onclick="event.preventDefault(); renderHome();" class="hover:text-gray-400">HOME</a>
+                </li>
+                <li class="relative">
+                    <button onclick="renderStoryHub()" class="hover:text-gray-400">Story</button>
+                    <div id="story-dropdown" class="absolute right-0 mt-2 w-64 max-h-[70vh] overflow-y-auto bg-black text-white border border-red-900/70 shadow-xl hidden p-2 z-50"></div>
+                </li>
+                <li class="relative">
+                    <button onclick="renderNews()" class="hover:text-gray-400">NEWS</button>
+                </li>
+                <li class="relative">
+                    <button onclick="toggleProducts()" class="hover:text-gray-400">PRODUCTS</button>
+                    <div id="dropdown-menu" class="absolute right-0 mt-2 w-56 max-h-[70vh] overflow-y-auto bg-black text-white border border-red-900/70 shadow-xl hidden p-2 z-50"></div>
+                </li>
+                <li><button onclick="renderArtistHub()" class="hover:text-gray-400">ARTISTS</button></li>
+                <li><button onclick="renderContact()" class="hover:text-gray-400">CONTACT</button></li>
+            </ul>
+        </div>
+    </nav>
+    <noscript>
+        <section class="max-w-6xl mx-auto px-6 py-10 bg-black text-white">
+            <h1>Akashura Guitars | Modern Electric Guitars</h1>
+            <p>Akashura Guitars builds modern electric guitars with a bold Shura identity for players who want distinctive stage presence, dependable playability and their own sound.</p>
+            <h2>AKASHURA SERIES</h2>
+            <p>Explore ASCETIC PATH, KARMIC INFERNO and HEAVENSCORCH electric guitars with product finishes and specifications.</p>
+            <h2>YAKSHA SERIES</h2>
+            <p>Explore SILENT NIRVANA and VEILED MOON modern electric guitars, colorways and player-focused specifications.</p>
+        </section>
+    </noscript>
+
+    <!-- 中间品牌区块 -->
+    <div id="brand-header" class="flex flex-col items-center justify-center py-1.5 bg-black shadow-sm border-b border-red-950 px-4">
+        <div class="w-[85%] md:w-[45%] max-w-[650px] flex flex-col items-center">
+            <div id="brand-logo-container" class="w-full flex justify-center mb-0">
+                <img id="brand-image" src="logo-formal.png" alt="Akashura Guitars 正式标志" class="w-full h-auto object-contain invert sepia saturate-[900%] hue-rotate-[330deg] brightness-110 contrast-125">
+            </div>
+            <h1 id="brand-title" class="text-4xl md:text-5xl font-extrabold tracking-widest text-white uppercase hidden">Akashura Guitars</h1>
+            <p id="brand-slogan" class="w-full text-center text-[9px] md:text-xs text-red-400 font-light uppercase mt-1 tracking-[0.26em] md:tracking-[0.43em] whitespace-nowrap pl-[0.26em] md:pl-[0.43em]">Built for Your Own Sound</p>
+            <div id="mode-switcher" class="mt-3 flex items-center justify-center gap-2" aria-label="Website mode">
+                <a id="ukiyo-mode-link" class="mode-link" href="https://akashuraguitars.github.io/light/">Ukiyo-e</a>
+                <a id="shura-mode-link" class="mode-link" href="index.html">Shura</a>
+                <a class="mode-link active" href="english.html" aria-current="page">English</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 形象大图 -->
+    <div id="hero-section" class="w-full relative overflow-hidden min-h-[520px] md:min-h-0 md:aspect-[16/5] bg-transparent">
+        <img id="hero-image" src="assets/shura-site-bg.png" class="absolute inset-0 w-full h-full object-cover md:object-contain object-center bg-black opacity-100" alt="Akashura Crimson Shura hero image">
+        <div class="absolute inset-0 bg-transparent pointer-events-none"></div>
+        <div class="absolute inset-0 bg-transparent pointer-events-none"></div>
+        <div class="absolute inset-y-0 right-0 w-1/3 bg-transparent pointer-events-none"></div>
+    </div>
+
+    <section class="border-b border-red-950/70 bg-[#0b0808]">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-red-950/70">
+            <div class="px-7 py-7 md:px-10">
+                <p class="text-[10px] uppercase tracking-[0.3em] text-red-500 mb-3">01 / Identity</p>
+                <h3 class="text-xl font-black text-white mb-2">一眼认出的角色感</h3>
+                <p class="text-sm leading-relaxed text-gray-400">让琴身、琴头与配色形成完整识别，不靠通用外型抢存在感。</p>
+            </div>
+            <div class="px-7 py-7 md:px-10">
+                <p class="text-[10px] uppercase tracking-[0.3em] text-red-500 mb-3">02 / Playability</p>
+                <h3 class="text-xl font-black text-white mb-2">为真实演奏而设计</h3>
+                <p class="text-sm leading-relaxed text-gray-400">从琴颈手感、拾音配置到舞台辨识度，视觉与功能一起成立。</p>
+            </div>
+            <div class="px-7 py-7 md:px-10">
+                <p class="text-[10px] uppercase tracking-[0.3em] text-red-500 mb-3">03 / Your Sound</p>
+                <h3 class="text-xl font-black text-white mb-2">为你的声音留下位置</h3>
+                <p class="text-sm leading-relaxed text-gray-400">先找到适合你的系列，再从具体规格与配色开始建立自己的舞台形象。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="totem-section" class="hidden bg-black border-y border-red-950/70">
+        <div class="max-w-6xl mx-auto px-5 md:px-10 py-10 md:py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-[1.08fr_0.92fr] gap-6 lg:gap-10 items-stretch">
+                <div class="relative min-h-[500px] md:min-h-[650px] overflow-hidden bg-[#070303] border border-red-950/60">
+                    <img id="totem-image" src="assets/shura-stage-warrior.jpg" class="absolute inset-0 w-full h-full object-cover" alt="AKSHURA 赤红修罗图腾">
+                    <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_42%,transparent_0%,rgba(120,0,0,0.20)_42%,rgba(0,0,0,0.92)_100%)]"></div>
+                    <div class="absolute left-0 top-0 h-full w-1.5 bg-red-700"></div>
+                    <div class="absolute left-5 bottom-5 right-5 md:left-8 md:bottom-8 md:right-8">
+                        <p class="text-[10px] uppercase tracking-[0.35em] text-red-400 mb-2">Crimson Shura</p>
+                        <h2 class="text-3xl md:text-6xl font-black uppercase leading-none">赤红修罗</h2>
+                    </div>
+                </div>
+                <div class="bg-black/85 text-white p-7 md:p-10 flex flex-col justify-between border border-red-950/70">
+                    <div>
+                        <p class="text-xs uppercase tracking-[0.35em] text-red-800 mb-5">AKSHURA 精神图腾</p>
+                        <h3 class="text-3xl md:text-5xl font-black uppercase leading-tight mb-6">从乐器到角色，从修罗到舞台。</h3>
+                        <div class="space-y-4 text-gray-300 leading-relaxed text-base md:text-lg">
+                            <p>新世代玩家不只买规格，也在寻找一种身份。琴要能上台、能录音、能拍短片，也要有让人愿意分享的第一眼。</p>
+                            <p>赤红、黑曜、夜叉、刀锋琴头与金色五金不是装饰，而是 AKASHURA 的市场语言：反复制品，做出自己的脾气。</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-3 mt-8">
+                        <div class="bg-black h-32 md:h-40 overflow-hidden border border-black">
+                            <img src="assets/shura-fire-guitarist.jpg" class="w-full h-full object-cover" alt="AKSHURA 火焰修罗">
+                        </div>
+                        <div class="bg-black h-32 md:h-40 overflow-hidden border border-black">
+                            <img src="assets/shura-logo-burst.jpg" class="w-full h-full object-cover" alt="AKSHURA 赤红标识">
+                        </div>
+                        <div class="bg-black h-32 md:h-40 overflow-hidden border border-black">
+                            <img src="assets/shura-ritual-wall.jpg" class="w-full h-full object-cover" alt="AKSHURA 修罗祭坛">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="symbol-wall" class="hidden bg-[#070403] border-b border-red-950/70 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-5 md:px-10 py-10 md:py-14">
+            <div class="grid grid-cols-1 lg:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-7 items-stretch">
+                <div class="bg-black/85 text-white p-7 md:p-10 flex flex-col justify-center border border-red-950/70">
+                    <p class="text-xs uppercase tracking-[0.35em] text-red-500 mb-5">品牌纹理</p>
+                    <h3 class="text-3xl md:text-5xl font-black uppercase leading-tight mb-5">让产品自己长出内容。</h3>
+                    <p class="text-gray-300 leading-relaxed text-base md:text-lg">每个系列都要能变成 Demo、短片、封面视觉与舞台造型。AKASHURA 的世界观不是附属包装，而是产品传播力的一部分。</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-3 min-h-[420px]">
+                    <div class="relative overflow-hidden bg-black md:col-span-2 md:row-span-2 border border-red-950/70">
+                        <img src="assets/shura-stage-warrior.jpg" class="absolute inset-0 w-full h-full object-cover opacity-95" alt="AKSHURA 修罗吉他主图">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-red-950/20"></div>
+                    </div>
+                    <div class="relative overflow-hidden bg-black border border-white/10">
+                        <img src="assets/shura-fire-guitarist.jpg" class="absolute inset-0 w-full h-full object-cover scale-110 origin-left opacity-90" alt="AKSHURA 修罗吉他切片">
+                    </div>
+                    <div class="relative overflow-hidden bg-black border border-white/10">
+                        <img src="assets/shura-ritual-wall.jpg" class="absolute inset-0 w-full h-full object-cover scale-110 origin-right opacity-80" alt="AKSHURA 火焰祭坛图腾">
+                    </div>
+                    <div class="relative overflow-hidden bg-red-950 border border-red-800">
+                        <img src="assets/shura-logo-burst.jpg" class="absolute inset-0 w-full h-full object-cover scale-125 opacity-60 mix-blend-screen" alt="AKSHURA 吉他红色纹理">
+                        <div class="absolute inset-0 bg-red-900/35"></div>
+                    </div>
+                    <div class="relative overflow-hidden bg-black border border-white/10">
+                        <img src="assets/akashura-fire-banner.jpg" class="absolute inset-0 w-full h-full object-cover scale-110 opacity-85" alt="AKSHURA 火焰笔刷横幅">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="content-view" class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 p-5 md:p-10">
+    </div>
+
+    <script>
+        const client = contentful.createClient({
+            space: 'w2up5vfofaou',
+            environment: 'codex',
+            accessToken: 'VGNRIRnLauegwmjZqzrm5zlceDtZt1Tq42PWr8Oh2Co'
+        });
+
+        const view = document.getElementById('content-view');
+        const dropdown = document.getElementById('dropdown-menu');
+        const storyDropdown = document.getElementById('story-dropdown');
+        const hero = document.getElementById('hero-section');
+        const totem = document.getElementById('totem-section');
+        const symbolWall = document.getElementById('symbol-wall');
+        const brandImage = document.getElementById('brand-image');
+        const brandSlogan = document.getElementById('brand-slogan');
+        const ukiyoModeLink = document.getElementById('ukiyo-mode-link');
+        const shuraModeLink = document.getElementById('shura-mode-link');
+        function setRoute(params = {}) {
+            const url = new URL(window.location.href);
+            url.search = '';
+            Object.entries(params).forEach(([key, value]) => url.searchParams.set(key, value));
+            history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+        }
+        function preserveModeLocation(baseUrl) {
+            const page = location.pathname.toLowerCase().endsWith('/detail.html') ? 'detail.html' : 'index.html';
+            return `${baseUrl}${page}${location.search}${location.hash}`;
+        }
+        if (ukiyoModeLink) ukiyoModeLink.href = preserveModeLocation(location.hostname === 'localhost' ? 'http://localhost:4188/' : 'https://akashuraguitars.github.io/light/');
+        if (shuraModeLink) shuraModeLink.href = `index.html${location.search}${location.hash}`;
+        const fallbackProductFamilies = [
+            {
+                name: '电吉他',
+                label: 'Electric Guitars',
+                order: 10
+            },
+            {
+                name: '电 Bass',
+                label: 'Electric Bass',
+                order: 20
+            },
+            {
+                name: '配件',
+                label: 'Accessories',
+                order: 30
+            }
+        ];
+
+        function toggleProducts() { dropdown.classList.toggle('hidden'); storyDropdown.classList.add('hidden'); }
+        function toggleStory() { storyDropdown.classList.toggle('hidden'); dropdown.classList.add('hidden'); }
+
+        function escapeText(value) {
+            return String(value ?? '').replace(/[&<>'"]/g, char => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'
+            })[char]);
+        }
+
+        function safeHttpUrl(value) {
+            try {
+                const url = new URL(String(value || ''), window.location.origin);
+                return ['http:', 'https:'].includes(url.protocol) ? url.href : '';
+            } catch (_) { return ''; }
+        }
+        function officialSeriesName(value) {
+            const name = String(value || '').trim();
+            if (/^(AKASHURA|AKASHURA SERIES)$/i.test(name)) return 'AKASHURA SERIES';
+            if (/^(YAKSHA|YAKSHA SERIES|NEON BEATS)$/i.test(name)) return 'YAKSHA SERIES';
+            return name;
+        }
+        function officialSubseriesName(value, seriesName) {
+            const name = String(value || '').trim();
+            if (/ASCETIC PATH|KARMIC INFERNO|HEAVENSCORCH|SILENT NIRVANA|VEILED MOON/i.test(name)) return name;
+            const series = officialSeriesName(seriesName);
+            if (series === 'AKASHURA SERIES') {
+                if (/^Standard$/i.test(name)) return '修行 / ASCETIC PATH';
+                if (/^EVO$/i.test(name)) return '红莲业火 / KARMIC INFERNO';
+                if (/^Chaos of Blade$/i.test(name)) return '焚天 / HEAVENSCORCH';
+            }
+            if (series === 'YAKSHA SERIES') {
+                if (/^Modern$/i.test(name)) return '寂灭 / SILENT NIRVANA';
+                if (/^Standard$/i.test(name)) return '幽月 / VEILED MOON';
+            }
+            return name || '未命名子系列';
+        }
+
+        function getImageUrl(fields) {
+            const img = fields.image || fields.seriesImage || fields.subseriesImage;
+            if (Array.isArray(img)) return img[0]?.fields?.file ? 'https:' + img[0].fields.file.url : null;
+            return img?.fields?.file ? 'https:' + img.fields.file.url : 'https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=300&q=80';
+        }
+
+        function getNewsImageUrl(fields) {
+            const img = fields.image;
+            if (Array.isArray(img)) return img[0]?.fields?.file ? 'https:' + img[0].fields.file.url : null;
+            return img?.fields?.file ? 'https:' + img.fields.file.url : null;
+        }
+
+        async function renderHome() {
+            setRoute();
+            hero.classList.remove('hidden');
+            totem.classList.add('hidden');
+            symbolWall.classList.add('hidden');
+            dropdown.classList.add('hidden');
+            storyDropdown.classList.add('hidden');
+
+            view.innerHTML = `
+                <section class="col-span-3 overflow-hidden border border-red-950/70 bg-black/90">
+                    <div class="grid grid-cols-1 lg:grid-cols-[0.72fr_1.28fr]">
+                        <div class="bg-gradient-to-br from-red-950 via-black to-black p-7 md:p-12 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-red-950/70">
+                            <div>
+                                <p class="text-xs uppercase tracking-[0.4em] text-red-500 mb-5">Origin of the Name</p>
+                                <h2 class="text-4xl md:text-6xl font-black uppercase leading-none text-white">AKA<br>＋ SHURA</h2>
+                            </div>
+                            <p class="mt-10 text-sm uppercase tracking-[0.24em] text-red-300/75">赤 · 修罗 · 修行 · 觉醒</p>
+                        </div>
+                        <div class="p-7 md:p-12 bg-black">
+                            <p class="text-xs uppercase tracking-[0.35em] text-red-500 mb-4">AKASHURA 品牌名称由来</p>
+                            <h3 class="text-3xl md:text-5xl font-black leading-tight text-white">人类本身，就活在修罗界。</h3>
+                            <div class="mt-7 grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="border-l-4 border-red-700 pl-5">
+                                    <p class="font-black text-xl text-white">AKA／赤</p>
+                                    <p class="mt-2 text-sm leading-relaxed text-gray-300">代表赤红、血性、生命力、火焰与意志，也直接连接主角“赤红修罗”。</p>
+                                </div>
+                                <div class="border-l-4 border-gray-500 pl-5">
+                                    <p class="font-black text-xl text-white">SHURA／修罗</p>
+                                    <p class="mt-2 text-sm leading-relaxed text-gray-300">来自阿修罗／Asura 的东亚文化转化，象征战斗、执念、冲突、竞争与永无止境的修练。</p>
+                                </div>
+                            </div>
+                            <p class="mt-8 text-gray-300 leading-relaxed">AKASHURA 不是邪恶魔神的名字，而是一套属于修练者的世界观。每个吉他手都会面对按不好的和弦、抓不到的节奏、控制不了的音色，以及一次次对自己的不满。这里的“修罗”，不是战争本身，而是<strong class="text-red-500">与自己的极限战斗</strong>。</p>
+                            <div class="mt-8 border-y border-white/15 py-6">
+                                <p class="text-center text-xl md:text-3xl font-black text-red-500">修行 → 执念 → 觉醒</p>
+                                <p class="mt-4 text-center text-sm md:text-base text-gray-300">真正的强大，不是成为另一个吉他英雄，而是找到只有自己能发出的声音。</p>
+                            </div>
+                            <p class="mt-7 text-center text-lg md:text-2xl font-black text-white">创造个性化声音，不走寻常路。</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="col-span-3">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-red-950/40">
+                        <button onclick="renderProductFamilyBySlug('electric-guitars')" class="group relative min-h-[340px] overflow-hidden text-left bg-black">
+                            <img src="assets/stage-guitars-red.jpg" class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:scale-105 transition duration-700" alt="电吉他">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"></div>
+                            <div class="absolute left-6 right-6 bottom-6">
+                                <p class="text-[10px] uppercase tracking-[0.34em] text-red-500 mb-3">Electric Guitars</p>
+                                <h2 class="text-3xl font-black uppercase">电吉他</h2>
+                                <p class="mt-3 text-sm text-gray-300">AKSHURA / YAKSHA</p>
+                            </div>
+                        </button>
+                        <button onclick="renderProductFamilyBySlug('electric-bass')" class="group relative min-h-[340px] overflow-hidden text-left bg-black">
+                            <img src="assets/banner-electric-bass.jpg" class="absolute inset-0 w-full h-full object-cover opacity-88 group-hover:scale-105 transition duration-700" alt="电 Bass">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"></div>
+                            <div class="absolute left-6 right-6 bottom-6">
+                                <p class="text-[10px] uppercase tracking-[0.34em] text-red-500 mb-3">Electric Bass</p>
+                                <h2 class="text-3xl font-black uppercase">电 Bass</h2>
+                                <p class="mt-3 text-sm text-gray-300">低频线预备区</p>
+                            </div>
+                        </button>
+                        <button onclick="renderProductFamilyBySlug('accessories')" class="group relative min-h-[340px] overflow-hidden text-left bg-black">
+                            <img src="assets/banner-accessories.jpg" class="absolute inset-0 w-full h-full object-cover opacity-88 group-hover:scale-105 transition duration-700" alt="配件">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"></div>
+                            <div class="absolute left-6 right-6 bottom-6">
+                                <p class="text-[10px] uppercase tracking-[0.34em] text-red-500 mb-3">Accessories</p>
+                                <h2 class="text-3xl font-black uppercase">配件</h2>
+                                <p class="mt-3 text-sm text-gray-300">拾音器 / 硬件 / 周边</p>
+                            </div>
+                        </button>
+                    </div>
+                </section>
+                <section class="col-span-3 overflow-hidden border border-red-950/70 bg-gradient-to-br from-black via-[#10090b] to-[#090c15]">
+                    <div class="grid grid-cols-1 lg:grid-cols-[0.78fr_1.22fr]">
+                        <div class="p-7 md:p-12 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-red-950/70">
+                            <p class="text-xs uppercase tracking-[0.35em] text-red-500 mb-5">AKASHURA Characters</p>
+                            <h2 class="text-3xl md:text-5xl font-black leading-tight text-white">赤紅修羅與夜叉，化身卡通公仔。</h2>
+                            <p class="mt-5 leading-relaxed text-gray-300">這兩款卡通公仔分別呈現赤紅修羅與夜叉的角色形象，將品牌故事中的兩位主角帶到你眼前。赤紅修羅以熾烈紅焰與戰意登場；夜叉則以沉靜冷冽的氣質，展現另一種力量。</p>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 p-5 md:p-8">
+                            <figure class="flex flex-col items-center border border-red-950/60 bg-black/70 p-4">
+                                <img src="assets/characters/crimson-asura-chibi.webp" class="h-[360px] md:h-[440px] w-full object-contain" alt="赤紅修羅卡通公仔形象" loading="lazy" decoding="async">
+                                <figcaption class="mt-3 text-center"><span class="block text-xl font-black text-red-500">赤紅修羅</span><span class="mt-1 block text-[10px] uppercase tracking-[0.3em] text-gray-400">Crimson Asura</span></figcaption>
+                            </figure>
+                            <figure class="flex flex-col items-center border border-blue-950/60 bg-black/70 p-4">
+                                <img src="assets/characters/yaksha-chibi.webp" class="h-[360px] md:h-[440px] w-full object-contain" alt="夜叉卡通公仔形象" loading="lazy" decoding="async">
+                                <figcaption class="mt-3 text-center"><span class="block text-xl font-black text-blue-300">夜叉</span><span class="mt-1 block text-[10px] uppercase tracking-[0.3em] text-red-400">Yaksha</span></figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </section>
+                <section class="col-span-3 py-4 md:py-8">
+                    <div class="flex items-end justify-between gap-4 mb-5">
+                        <div>
+                            <p class="text-xs uppercase tracking-[0.35em] text-red-500 mb-2">Featured</p>
+                            <h2 class="text-2xl md:text-4xl font-black uppercase">找到你的第一把 AKASHURA</h2>
+                        </div>
+                        <button onclick="toggleProducts()" class="hidden md:block text-xs uppercase tracking-[0.25em] text-gray-300 hover:text-white">全部产品</button>
+                    </div>
+                    <div id="home-product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10">
+                        ${conceptCards()}
+                    </div>
+                </section>
+                <section class="col-span-3 border-y border-red-950/60 bg-black/80">
+                    <div class="p-7 md:p-12 lg:p-16">
+                        <p class="text-xs uppercase tracking-[0.35em] text-red-500 mb-5">AKASHURA / BRAND STORY</p>
+                        <h2 class="max-w-4xl text-3xl md:text-5xl font-black leading-tight text-white">在吉他修行中，燃烧的赤红之火。</h2>
+                        <p class="mt-5 max-w-4xl text-base md:text-lg text-gray-300 leading-relaxed">音乐，是世界上最苦涩也最甜美的修行。每一次反复练习，都是与自我进行的无声战斗；AKASHURA 把这份修行感、赤红火焰与现代电吉他设计，放进同一个品牌故事。</p>
+                        <button onclick="renderStoryHub()" class="mt-8 px-6 py-3 bg-red-700 hover:bg-red-600 text-xs uppercase tracking-widest">阅读品牌故事</button>
+                    </div>
+                </section>
+            `;
+
+            renderHomeProducts();
+            renderHomeStories();
+        }
+
+        async function renderHomeProducts() {
+            const grid = document.getElementById('home-product-grid');
+            if (!grid) return;
+
+            try {
+                const data = await client.getEntries({ content_type: 'guitar', include: 2, limit: 100 });
+                const preferredOrder = [
+                    'guitar-akshura-chaos-amethyst-formal',
+                    'guitar-akshura-chaos-aquamarine-formal',
+                    'guitar-akshura-chaos-white-logo-formal',
+                    'guitar-neon-crimson-standard',
+                    'guitar-neon-indigo-modern',
+                    'guitar-neon-ivory-standard',
+                    'guitar-neon-mint-modern',
+                    'guitar-neon-magenta-modern',
+                    'guitar-akshura-crimson-evo',
+                    'guitar-akshura-prism-standard',
+                    'guitar-akshura-violet-flagship',
+                    'guitar-akshura-inferno-standard',
+                    'guitar-akshura-obsidian-flagship',
+                    'guitar-akshura-goldtop-evo',
+                    'guitar-akshura-cyan-standard',
+                    'guitar-akshura-magenta-evo',
+                    'guitar-akshura-copper-evo',
+                    'guitar-akshura-forest-standard'
+                ];
+                const products = data.items
+                    .filter(item => preferredOrder.includes(item.sys.id))
+                    .sort((a, b) => preferredOrder.indexOf(a.sys.id) - preferredOrder.indexOf(b.sys.id))
+                    .slice(0, 15);
+
+                if (!products.length) return;
+                grid.innerHTML = products.map(item => {
+                    const title = item.fields.title || '未命名产品';
+                    const line = title.startsWith('YAKSHA') ? 'YAKSHA' : 'AKSHURA';
+                    const tier = title.match(/Standard|Modern|EVO|Chaos of Blade|Flagship/i)?.[0] || '已上架';
+                    return `
+                        <a href="detail-en.html?id=${item.sys.id}" class="group bg-white text-[#171717] overflow-hidden block border border-red-950/25 shadow-xl">
+                            <div class="relative aspect-[16/9] bg-white overflow-hidden">
+                                <img src="${getImageUrl(item.fields)}" class="absolute inset-0 w-full h-full object-contain p-4 group-hover:scale-105 transition duration-700" alt="${title}">
+                            </div>
+                            <div class="p-5 border-t border-red-950/15">
+                                <p class="text-[10px] uppercase tracking-[0.28em] text-red-600 mb-2">${line}</p>
+                                <h3 class="text-xl font-black uppercase leading-tight text-[#171717]">${title.replace(line, '').trim()}</h3>
+                                <p class="mt-2 text-xs uppercase tracking-[0.24em] text-zinc-600">${tier}</p>
+                            </div>
+                        </a>
+                    `;
+                }).join('');
+            } catch (err) {
+                console.error(err);
+            }
+        }
+
+        function conceptCards(filterLine = null) {
+            const concepts = [
+                {
+                    line: 'YAKSHA SERIES',
+                    name: '绯红',
+                    tier: '幽月 / VEILED MOON · 1999',
+                    tag: 'HSS 泛用平台，保留 Strat 系的速度与亮度',
+                    specs: 'Alder 琴身 / 烤枫木加碳纤补强琴颈 / 科技乌木指板 / 25.5 吋弦长 / 24 格不锈钢 Jumbo / 后段陶瓷双线圈 + 中前段 Alnico 5',
+                    image: 'assets/neon-crimson.jpg'
+                },
+                {
+                    line: 'YAKSHA SERIES',
+                    name: '靛蓝',
+                    tier: '寂灭 / SILENT NIRVANA · 3999',
+                    tag: '贴皮面板与 HH 可切单，舞台辨识度更高',
+                    specs: 'Alder 琴身 + 贴皮面板 / 烤枫木加碳纤补强琴颈 / 烤枫木指板 / 12-16 吋复合弧度 / HH 四芯可切单 / 500k 音量与音色控制',
+                    image: 'assets/neon-indigo.jpg'
+                },
+                {
+                    line: 'YAKSHA SERIES',
+                    name: '象牙',
+                    tier: '幽月 / VEILED MOON · 1999',
+                    tag: '干净外观的工作琴，重点放在稳定与反应',
+                    specs: 'Bolt-On 结构 / SlimTaper C-shape / 第 1 格 19.7mm 到第 12 格 21.2mm / TUQS 上枕 / Wilkinson VS100N 规格桥系 / D Addario EXL120',
+                    image: 'assets/neon-ivory.jpg'
+                },
+                {
+                    line: 'YAKSHA SERIES',
+                    name: '薄荷',
+                    tier: '寂灭 / SILENT NIRVANA · 3999',
+                    tag: 'Modern 规格的亮色提案，适合流行与融合乐手',
+                    specs: '贴皮面板 / 烤枫木指板 / 24 格不锈钢 Jumbo / HH 陶瓷 + Alnico 5 可切单 / 0.022uF orange drop 电容 / 金色五金',
+                    image: 'assets/neon-mint.jpg'
+                },
+                {
+                    line: 'YAKSHA SERIES',
+                    name: '洋红',
+                    tier: '寂灭 / SILENT NIRVANA · 3999',
+                    tag: '高对比主奏配色，保留 Modern 的双线圈切换弹性',
+                    specs: 'Alder 琴身 + 贴皮面板 / 25.5 吋弦长 / 12-16 吋混合弧度 / Gotoh Magnum Lock-Trad 规格弦钮 / Wilkinson VS100N 规格颤音桥',
+                    image: 'assets/neon-magenta.jpg'
+                },
+                {
+                    line: 'AKASHURA SERIES',
+                    name: '绯红',
+                    tier: '红莲业火 / KARMIC INFERNO · 2999',
+                    tag: 'Ash 琴身与 UV 虎纹面板，把攻击性推到前台',
+                    specs: 'Ash 琴身 / UV Print 虎纹面板 / 烤枫木加碳纤补强琴颈 / 烤枫木指板 / HH 四芯可切单 / 后段陶瓷 12-14K + 前段 Alnico 5',
+                    image: 'assets/akshura-official/akshura-crimson-evo-official.jpg'
+                },
+                {
+                    line: 'AKASHURA SERIES',
+                    name: '棱镜',
+                    tier: '修行 / ASCETIC PATH · 1999',
+                    tag: '入门金属线，轮廓锐利但规格不妥协',
+                    specs: 'Alder 琴身 / Bolt-On 结构 / 25.5 吋弦长 / 科技乌木指板 / 24 格不锈钢 Jumbo / HH 配置 / 拉起可切单 / 金色五金',
+                    image: 'assets/akshura-official/akshura-violet-burst-standard.jpg'
+                },
+                {
+                    line: 'AKASHURA SERIES',
+                    name: '紫鬼',
+                    tier: '修行 / ASCETIC PATH · 1999',
+                    tag: '紫色鬼面意象的 Standard 款，保留锋利轮廓与稳定入门规格',
+                    specs: 'Alder 琴身 / Bolt-On 结构 / 25.5 吋弦长 / 科技乌木指板 / 24 格不锈钢 Jumbo / HH 配置 / 拉起可切单 / 金色五金',
+                    image: 'assets/akshura-official/akshura-violet-flagship-official.jpg'
+                },
+                {
+                    line: 'AKASHURA SERIES',
+                    name: '炎刃',
+                    tier: '修行 / ASCETIC PATH · 1999',
+                    tag: '红色刀锋外观，搭配标准 HH 金属配置',
+                    specs: 'Alder 琴身 / SlimTaper C-shape / 19-20mm 琴颈厚度 / 43mm TUQS 上枕 / 12-16 吋复合弧度 / 1 音量 1 音色，拉起可切单',
+                    image: 'assets/akshura-official/akshura-tangerine-standard.jpg'
+                },
+                {
+                    line: 'AKASHURA SERIES',
+                    name: '黑潮',
+                    tier: '修行 / ASCETIC PATH · 1999',
+                    tag: '黑曜潮纹的 Standard 款，低调、锐利，适合重型节奏',
+                    specs: 'Alder 琴身 / Bolt-On 结构 / 25.5 吋弦长 / 科技乌木指板 / 24 格不锈钢 Jumbo / HH 配置 / 拉起可切单 / 金色五金',
+                    image: 'assets/akshura-official/akshura-obsidian-standard-official.jpg'
+                },
+                {
+                    line: 'AKASHURA SERIES',
+                    name: '金顶',
+                    tier: '红莲业火 / KARMIC INFERNO · 2999',
+                    tag: '金色面板与红色拾音器形成舞台焦点',
+                    specs: 'Ash 琴身 / 金色金属漆面 / 烤枫木琴颈 / HH 可切单 / 复古金色五金 / 适合主奏与硬摇滚',
+                    image: 'assets/akshura-official/akshura-goldtop-evo.jpg'
+                },
+                {
+                    line: 'AKASHURA SERIES',
+                    name: '青岚',
+                    tier: '修行 / ASCETIC PATH · 1999',
+                    tag: '冷色金属线，保留 AKSHURA 琴身攻击轮廓',
+                    specs: 'Alder 琴身 / 科技乌木指板 / 24 格不锈钢 Jumbo / HH 陶瓷 + Alnico 5 / 12-16 吋复合弧度',
+                    image: 'assets/akshura-official/akshura-cyan-standard.jpg'
+                },
+                {
+                    line: 'AKASHURA SERIES',
+                    name: '洋红',
+                    tier: '红莲业火 / KARMIC INFERNO · 2999',
+                    tag: '更鲜明的舞台色，适合视觉系与现代金属',
+                    specs: 'Ash 琴身 / 高亮洋红面板 / 烤枫木加碳纤补强琴颈 / HH 四芯可切单 / 金色五金',
+                    image: 'assets/akshura-official/akshura-magenta-evo.jpg'
+                },
+                {
+                    line: 'AKASHURA SERIES',
+                    name: '铜橙',
+                    tier: '红莲业火 / KARMIC INFERNO · 2999',
+                    tag: '暖色木纹与红色拾音器，兼具速度感与手工味',
+                    specs: 'Ash 琴身 / 火焰纹视觉面板 / 烤枫木指板 / HH 可切单 / Wilkinson 规格桥系 / 金色五金',
+                    image: 'assets/akshura-official/akshura-copper-evo.jpg'
+                },
+                {
+                    line: 'AKSHURA',
+                    name: '森林',
+                    tier: '修行 / ASCETIC PATH · 1999',
+                    tag: '黑绿低调配色，适合重型节奏与暗色舞台',
+                    specs: 'Alder 琴身 / 深绿金属面板 / 24 格不锈钢 Jumbo / HH 配置 / 拉起可切单 / 黑金五金',
+                    image: 'assets/akshura-official/akshura-forest-standard.jpg'
+                }
+            ];
+
+            return concepts
+                .filter(item => !filterLine || item.line === filterLine)
+                .map(item => `
+                <article class="group bg-white text-[#171717] border border-red-950/25 shadow-xl overflow-hidden">
+                    <img src="${item.image}" class="w-full aspect-[16/9] object-contain bg-white p-4" alt="${item.name}">
+                    <div class="p-5 md:p-6">
+                        <p class="text-[10px] uppercase tracking-[0.28em] text-zinc-500 mb-2">${item.line}</p>
+                        <p class="text-xs uppercase tracking-[0.24em] text-red-700 mb-3">${item.tier}</p>
+                        <h3 class="text-xl font-black uppercase mb-3 text-[#171717]">${item.name}</h3>
+                        <p class="text-sm font-bold text-zinc-800 mb-3">${item.tag}</p>
+                        <p class="text-sm leading-relaxed text-zinc-600">${item.specs}</p>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        function categoryGuide() {
+            const categories = [
+                {
+                    title: 'YAKSHA SERIES',
+                    subtitle: '寂灭 / SILENT NIRVANA · 幽月 / VEILED MOON',
+                    body: 'YAKSHA SERIES 的两个子系列：寂灭与幽月。'
+                },
+                {
+                    title: 'AKASHURA SERIES',
+                    subtitle: '修行 / ASCETIC PATH · 红莲业火 / KARMIC INFERNO · 焚天 / HEAVENSCORCH',
+                    body: 'AKASHURA SERIES 的三个子系列：修行、红莲业火与焚天。'
+                },
+            ];
+
+            return categories.map(item => `
+                <article class="border border-white/10 bg-black/75 p-6">
+                    <p class="text-[10px] uppercase tracking-[0.3em] text-red-500 mb-3">${item.subtitle}</p>
+                    <h3 class="text-2xl font-black uppercase mb-4">${item.title}</h3>
+                    <p class="text-sm leading-relaxed text-gray-300">${item.body}</p>
+                </article>
+            `).join('');
+        }
+
+        function storyGuide() {
+            const items = [
+                {
+                    title: '品牌宣言',
+                    label: 'Manifesto',
+                    body: 'AKASHURA 不做复古复制品。这里整理品牌为什么从玩家身份、舞台辨识度与现代机能出发。'
+                },
+                {
+                    title: '设计语言',
+                    label: 'Design',
+                    body: '把赤红修罗、夜叉美学、刀锋琴头、配色与系列差异整理成可延伸的品牌视觉系统。'
+                },
+                {
+                    title: '开发日志',
+                    label: 'Build Notes',
+                    body: '记录规格选择、样琴调整、正式配色与上架节奏，让每次产品更新都能变成故事。'
+                }
+            ];
+
+            return items.map(item => `
+                <article class="border border-white/10 bg-black/75 p-6">
+                    <p class="text-[10px] uppercase tracking-[0.3em] text-red-500 mb-3">${item.label}</p>
+                    <h3 class="text-2xl font-black uppercase mb-4">${item.title}</h3>
+                    <p class="text-sm leading-relaxed text-gray-300">${item.body}</p>
+                </article>
+            `).join('');
+        }
+
+        function getStorySummary(fields) {
+            const nodes = fields.storyBox?.content || [];
+            const text = nodes
+                .filter(node => node.nodeType === 'paragraph')
+                .map(node => node.content?.map(child => child.value || '').join('') || '')
+                .join(' ')
+                .trim();
+            return text ? text.slice(0, 96) + (text.length > 96 ? '...' : '') : '这篇故事已经在数据库建立，可继续补上品牌脉络、开发过程或视觉说明。';
+        }
+
+        function getStoryImage(fields) {
+            const assetNode = fields.storyBox?.content?.find(node => node.nodeType === 'embedded-asset-block');
+            const file = assetNode?.data?.target?.fields?.file;
+            return file?.url ? 'https:' + file.url : 'assets/akashura-logo-dragon.jpg';
+        }
+
+        function getStoryHeroImage() {
+            return 'assets/akshura-crimson.jpg';
+        }
+
+        function hyperFrameShowcase() {
+            const frames = [
+                {
+                    image: 'assets/shura-stage-warrior.jpg',
+                    label: 'Frame 01',
+                    title: '修罗登场',
+                    text: '第一眼建立品牌气势，红、黑、火光先把情绪打满。'
+                },
+                {
+                    image: 'assets/shura-guitar-hero-02.jpg',
+                    label: 'Frame 02',
+                    title: '琴体近景',
+                    text: '把视觉压到产品轮廓，让故事不是装饰，而是进入产品。'
+                },
+                {
+                    image: 'assets/akashura-logo-blade.jpg',
+                    label: 'Frame 03',
+                    title: '赤红笔势',
+                    text: 'Logo、刀锋、刷痕成为品牌识别，不只靠单张主视觉。'
+                },
+                {
+                    image: 'assets/stage-guitars-redblue.jpg',
+                    label: 'Frame 04',
+                    title: '舞台冷暖',
+                    text: '用蓝红对比保留现代感，避免全站只剩单一火焰色。'
+                },
+                {
+                    image: 'assets/brand-element-uucmpy.jpg',
+                    label: 'Frame 05',
+                    title: '图腾密度',
+                    text: '素材会像分镜墙一样铺开，Story 区负责承接世界观。'
+                }
+            ];
+
+            return `
+                <section class="col-span-3 max-w-6xl mx-auto my-10 md:my-14 overflow-hidden">
+                    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-5">
+                        <div>
+                            <p class="text-[10px] uppercase tracking-[0.38em] text-red-500 mb-3">Hyper Frame Story</p>
+                            <h2 class="text-3xl md:text-5xl font-black uppercase leading-none">视觉分镜墙</h2>
+                        </div>
+                        <p class="max-w-lg text-sm text-gray-300 leading-relaxed">把素材拆成连续画面，让品牌故事像一段可滑动的预告片。手机上横向滑动，桌面上用鼠标滚轮或拖曳观看。</p>
+                    </div>
+                    <div class="hyper-frame">
+                        ${frames.map(frame => `
+                            <figure class="hyper-card">
+                                <img src="${frame.image}" alt="${frame.title}">
+                                <figcaption class="hyper-card-body">
+                                    <p class="text-[10px] uppercase tracking-[0.3em] text-red-500 mb-3">${frame.label}</p>
+                                    <h3 class="text-2xl md:text-3xl font-black uppercase leading-none">${frame.title}</h3>
+                                    <p class="mt-4 text-sm text-gray-300 leading-relaxed">${frame.text}</p>
+                                </figcaption>
+                            </figure>
+                        `).join('')}
+                    </div>
+                </section>
+            `;
+        }
+
+        async function renderHomeFamilies() {
+            const grid = document.getElementById('home-family-grid');
+            if (!grid) return;
+
+            try {
+                const data = await client.getEntries({ content_type: 'productFamily', order: 'fields.order', limit: 20 });
+                if (!data.items.length) return;
+                grid.innerHTML = data.items.map(family => {
+                    const fields = family.fields;
+                    return `
+                        <button onclick="renderProductFamily('${family.sys.id}')" class="group text-left bg-black/75 border border-white/10 overflow-hidden">
+                            <div class="aspect-[16/10] bg-black overflow-hidden">
+                                <img src="${getFamilyBanner(fields)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="${fields.name || '产品大类'}">
+                            </div>
+                            <div class="p-6">
+                                <p class="text-[10px] uppercase tracking-[0.3em] text-red-500 mb-3">${fields.slug || 'product family'}</p>
+                                <h3 class="text-2xl font-black uppercase mb-3">${fields.name || '产品大类'}</h3>
+                                <p class="text-sm leading-relaxed text-gray-300">${fields.description || '进入大类后再选择系列、子系列与具体产品。'}</p>
+                            </div>
+                        </button>
+                    `;
+                }).join('');
+            } catch (err) { console.error(err); }
+        }
+
+        async function renderHomeStories() {
+            const grid = document.getElementById('home-story-grid');
+            if (!grid) return;
+
+            try {
+                const data = await client.getEntries({ content_type: 'story', include: 2, limit: 6 });
+                if (!data.items.length) return;
+                grid.innerHTML = data.items.map(story => {
+                    const fields = story.fields;
+                    return `
+                        <button onclick="renderStory('${story.sys.id}')" class="group relative min-h-[320px] text-left bg-black text-white overflow-hidden">
+                            <img src="${getStoryImage(fields)}" class="absolute inset-0 w-full h-full object-cover opacity-65 group-hover:scale-105 transition duration-700" alt="${fields.brandStory || '品牌故事'}">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/35 to-transparent"></div>
+                            <div class="absolute left-6 right-6 bottom-6">
+                                <p class="text-[10px] uppercase tracking-[0.3em] text-red-500 mb-3">Story</p>
+                                <h3 class="text-2xl font-black uppercase leading-tight">${fields.brandStory || '品牌故事'}</h3>
+                            </div>
+                        </button>
+                    `;
+                }).join('');
+            } catch (err) { console.error(err); }
+        }
+
+        function renderConceptLine() {
+            hero.classList.add('hidden');
+            totem.classList.add('hidden');
+            symbolWall.classList.add('hidden');
+            dropdown.classList.add('hidden');
+            storyDropdown.classList.add('hidden');
+
+            view.innerHTML = `
+                <section class="col-span-3 max-w-6xl mx-auto">
+                    <div class="mb-8">
+                        <p class="text-xs uppercase tracking-[0.4em] text-red-500 mb-3">视觉样张</p>
+                        <h1 class="text-4xl md:text-6xl font-black uppercase leading-none">两条正式主线的设计提案。</h1>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 md:gap-6">${conceptCards()}</div>
+                    <div class="mt-8 grid grid-cols-1 lg:grid-cols-[1fr_1fr] gap-8">
+                        <img src="assets/akshura-official/akshura-lineup-five.jpg" class="w-full bg-black shadow-2xl object-contain max-h-[620px]" alt="AKSHURA official lineup">
+                        <div class="bg-black/85 text-white p-8 md:p-10 border border-red-950/70">
+                            <p class="text-xs uppercase tracking-[0.35em] text-red-500 mb-5">数据库分类逻辑</p>
+                            <div class="space-y-6">
+                                <div>
+                                    <h3 class="text-xl font-black uppercase">YAKSHA</h3>
+                                    <p class="text-gray-300 leading-relaxed">泛用的 Strat-style 基础：赤杨木琴身、快速烤枫木琴颈、24 格不锈钢品丝、颤音系统，以及 HSS / HH 的线路选择。</p>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-black uppercase">AKSHURA</h3>
+                                    <p class="text-gray-300 leading-relaxed">金属琴分支：更大胆的琴身语言、HH 可切单线路、EVO 涂装研究，以及采用高阶木料与 Duncan 拾音器的旗舰层级。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 bg-black/75 border border-white/10 p-8 md:p-10">
+                        <h2 class="text-2xl md:text-4xl font-black uppercase mb-5">展示準则</h2>
+                        <p class="text-gray-300 leading-relaxed text-lg">这里只展示电吉他大类底下的 AKSHURA 与 YAKSHA 设计方向；真正的 PRODUCTS 架构保留「大类 > 系列 > 子系列 > 产品」的扩充空间。</p>
+                    </div>
+                </section>
+            `;
+        }
+
+        async function initNav() {
+            try {
+                const familyData = await client.getEntries({ content_type: 'productFamily', order: 'fields.order' });
+
+                const families = familyData.items.length
+                    ? familyData.items.map(item => ({
+                        id: item.sys.id,
+                        name: item.fields.name,
+                        label: item.fields.slug || item.fields.name,
+                        order: item.fields.order || 999
+                    })).sort((a, b) => a.order - b.order)
+                    : fallbackProductFamilies;
+
+                dropdown.innerHTML = families.map(family => `
+                    <button onclick="renderProductFamily('${family.id}'); toggleProducts();" class="block w-full text-left px-4 py-3 hover:bg-red-950/60">
+                        <span class="block text-[10px] uppercase tracking-[0.2em] text-red-500 truncate">${family.label}</span>
+                        <span class="block pt-1 text-sm font-black text-white truncate">${family.name}</span>
+                    </button>
+                `).join('');
+                if (!dropdown.innerHTML) {
+                    dropdown.innerHTML = '<p class="px-4 py-2 text-xs text-gray-500">数据库尚未建立产品架构</p>';
+                }
+                
+                storyDropdown.innerHTML = `
+                    <button onclick="renderStoryHub(); toggleStory();" class="block w-full text-left px-4 py-3 hover:bg-red-950/60">
+                        <span class="block text-[10px] uppercase tracking-[0.2em] text-red-500">Story</span>
+                        <span class="block pt-1 text-sm font-black text-white truncate">品牌故事</span>
+                    </button>
+                `;
+                
+                const siteData = await client.getEntries({ content_type: 'siteSettings', include: 1 });
+                if (siteData.items.length > 0) {
+                    const fields = siteData.items[0].fields;
+                    const heroImg = document.getElementById('hero-image');
+                    if (fields.heroImage && !heroImg.getAttribute('src')) heroImg.src = 'https:' + fields.heroImage.fields.file.url;
+                    brandSlogan.textContent = 'Built for Your Own Sound';
+                }
+            } catch (err) { console.error(err); }
+        }
+
+        function getFamilyBanner(fields) {
+            const slug = fields.slug || '';
+            if (slug === 'electric-bass') return 'assets/banner-electric-bass.jpg';
+            if (slug === 'accessories') return 'assets/banner-accessories.jpg';
+            return 'assets/stage-guitars-red.jpg';
+        }
+
+        async function renderProductFamilyBySlug(slug) {
+            setRoute({ familySlug: slug });
+            try {
+                const data = await client.getEntries({ content_type: 'productFamily', 'fields.slug': slug, limit: 1 });
+                if (data.items.length) renderProductFamily(data.items[0].sys.id);
+            } catch (err) {
+                console.error(err);
+            }
+        }
+
+        async function renderProductFamily(familyId) {
+            setRoute({ family: familyId });
+            hero.classList.add('hidden');
+            totem.classList.add('hidden');
+            symbolWall.classList.add('hidden');
+            dropdown.classList.add('hidden');
+            storyDropdown.classList.add('hidden');
+
+            try {
+                const family = await client.getEntry(familyId);
+                const [data, seriesData] = await Promise.all([
+                    client.getEntries({ content_type: 'category', include: 1, limit: 100 }),
+                    client.getEntries({ content_type: 'series', include: 1, limit: 100 })
+                ]);
+                const categoryIds = new Set(data.items
+                    .filter(cat => cat.fields.productFamily?.sys?.id === familyId)
+                    .map(cat => cat.sys.id));
+                const seriesMap = new Map();
+                seriesData.items
+                    .filter(item => categoryIds.has(item.fields.category?.sys?.id))
+                    .forEach(item => {
+                        const key = (item.fields.series || item.sys.id).trim().toLowerCase().replace(/\s+/g, '-');
+                        const current = seriesMap.get(key);
+                        if (!current || (item.sys.id.startsWith('series-') && !current.sys.id.startsWith('series-'))) {
+                            seriesMap.set(key, item);
+                        }
+                    });
+                const seriesItems = Array.from(seriesMap.values())
+                    .sort((a, b) => (a.fields.series || '').localeCompare(b.fields.series || ''));
+                const banner = getFamilyBanner(family.fields);
+                const seriesPreview = (item) => {
+                    return (item.fields.seriesImage || item.fields.image)
+                        ? getImageUrl(item.fields)
+                        : getFamilyBanner(family.fields);
+                };
+
+                view.innerHTML = `
+                    <section class="col-span-3 -mx-5 md:-mx-10 -mt-5 md:-mt-10 mb-4">
+                        <div class="relative min-h-[360px] md:min-h-[460px] overflow-hidden bg-black">
+                            <img src="${banner}" class="absolute inset-0 w-full h-full object-cover" alt="${family.fields.name || '产品大类'} banner">
+                            <div class="absolute inset-0 bg-gradient-to-r from-black via-black/70 to-transparent"></div>
+                            <div class="absolute inset-0 flex items-center">
+                                <div class="max-w-6xl mx-auto w-full px-8 md:px-12">
+                                    <p class="text-xs uppercase tracking-[0.35em] text-red-500 mb-4">PRODUCT FAMILY</p>
+                                    <h1 class="text-4xl md:text-7xl font-black uppercase leading-none">${family.fields.name || '产品大类'}</h1>
+                                    <p class="max-w-2xl mt-5 text-sm md:text-lg text-gray-200 leading-relaxed">${family.fields.description || '选择系列后直接进入子分类。'}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="col-span-3">
+                        <div class="flex items-end justify-between gap-4 mb-5">
+                            <div>
+                                <p class="text-xs uppercase tracking-[0.35em] text-red-500 mb-2">系列</p>
+                                <h2 class="text-2xl md:text-4xl font-black uppercase">选择系列</h2>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
+                            ${seriesItems.map(series => `
+                                <button onclick="renderSubSeries('${series.sys.id}')" class="group text-left bg-black/85 text-white border border-white/10 overflow-hidden shadow-xl">
+                                    <div class="aspect-[16/10] bg-zinc-950 overflow-hidden">
+                                        <img src="${seriesPreview(series)}" class="w-full h-full object-contain object-center bg-black group-hover:scale-105 transition duration-500" alt="${series.fields.series || '系列'}">
+                                    </div>
+                                    <div class="p-6">
+                                        <p class="text-[10px] uppercase tracking-[0.25em] text-red-700 mb-3">${family.fields.name || '产品大类'}</p>
+                                        <h3 class="text-2xl font-black uppercase">${officialSeriesName(series.fields.series) || '未命名系列'}</h3>
+                                    </div>
+                                </button>
+                            `).join('') || '<p class="col-span-3 text-center uppercase">这个大类的系列规划中。</p>'}
+                        </div>
+                    </section>
+                `;
+            } catch (err) { console.error(err); }
+        }
+
+        async function renderSeries(catId) {
+            setRoute({ cat: catId });
+            hero.classList.add('hidden');
+            totem.classList.add('hidden');
+            symbolWall.classList.add('hidden');
+            try {
+                const category = await client.getEntry(catId);
+                let familyName = '产品大类';
+                if (category.fields.productFamily?.sys?.id) {
+                    try {
+                        const family = await client.getEntry(category.fields.productFamily.sys.id);
+                        familyName = family.fields.name || familyName;
+                    } catch (familyErr) {
+                        console.warn(familyErr);
+                    }
+                }
+                const data = await client.getEntries({ content_type: 'series' });
+                const filtered = data.items.filter(s => s.fields.category?.sys?.id === catId);
+                view.innerHTML = `
+                    <section class="col-span-3 mb-2">
+                        <p class="text-xs uppercase tracking-[0.35em] text-red-500 mb-3">${familyName} / 系列</p>
+                        <h1 class="text-4xl md:text-6xl font-black uppercase leading-none">${category.fields.name || '未命名系列'}</h1>
+                    </section>
+                    ${filtered.map(s => `
+                        <div onclick="renderSubSeries('${s.sys.id}')" class="bg-black/85 p-4 shadow-lg cursor-pointer hover:scale-105 transition text-center border border-white/10">
+                            <div class="aspect-[16/9] bg-black overflow-hidden mb-4 border border-red-950/40">
+                                <img src="${getImageUrl(s.fields)}" class="w-full h-full object-contain object-center">
+                            </div>
+                            <h2 class="text-xl font-bold uppercase text-red-600">${officialSeriesName(s.fields.series) || '未命名系列'}</h2>
+                        </div>
+                    `).join('') || '<p class="col-span-3 text-center uppercase">这个系列尚未建立子系列</p>'}
+                `;
+            } catch (err) { console.error(err); }
+        }
+
+        async function renderSubSeries(seriesId) {
+            setRoute({ series: seriesId });
+            try {
+                const data = await client.getEntries({ content_type: 'subseries' });
+                const parent = await client.getEntry(seriesId).catch(() => null);
+                const parentName = officialSeriesName(parent?.fields?.series || '');
+                const filtered = data.items.filter(ss => {
+                    const sId = Array.isArray(ss.fields.series) ? ss.fields.series[0]?.sys?.id : ss.fields.series?.sys?.id;
+                    return sId === seriesId;
+                });
+                view.innerHTML = filtered.map(ss => `
+                    <div onclick="renderProducts('${ss.sys.id}')" class="bg-black/85 p-4 shadow-lg cursor-pointer hover:scale-105 transition text-center border border-white/10">
+                        <div class="aspect-[16/9] bg-black overflow-hidden mb-4 border border-red-950/40">
+                            <img src="${getImageUrl(ss.fields)}" class="w-full h-full object-contain object-center">
+                        </div>
+                        <h2 class="text-xl font-bold uppercase text-red-600">${officialSubseriesName(ss.fields.name || ss.fields.subseriesName, parentName)}</h2>
+                    </div>
+                `).join('');
+            } catch (err) { console.error(err); }
+        }
+
+        async function renderProducts(subSeriesId) {
+            setRoute({ subseries: subSeriesId });
+            try {
+                const data = await client.getEntries({ content_type: 'guitar' });
+                const filtered = data.items.filter(g => {
+                    const subId = Array.isArray(g.fields.subseries) ? g.fields.subseries[0]?.sys?.id : g.fields.subseries?.sys?.id;
+                    return subId === subSeriesId;
+                });
+                if (filtered.length === 0) { view.innerHTML = '<p class="col-span-3 text-center uppercase">目前没有产品。</p>'; return; }
+                view.innerHTML = filtered.map(g => `
+                    <a href="detail-en.html?id=${g.sys.id}" class="bg-black/85 p-4 shadow-lg hover:scale-105 transition block border border-white/10">
+                        <div class="aspect-[16/9] bg-white overflow-hidden mb-4 border border-red-950/40">
+                            <img src="${getImageUrl(g.fields)}" class="w-full h-full object-contain object-center">
+                        </div>
+                        <h2 class="font-bold text-lg uppercase text-red-600">${g.fields.title || '未命名琴款'}</h2>
+                    </a>
+                `).join('');
+            } catch (err) { console.error(err); }
+        }
+
+        function renderRichText(nodes = []) {
+            return nodes.map(node => {
+                const text = (node.content || []).map(child => {
+                    if (child.nodeType === 'hyperlink') {
+                        const label = child.content?.map(c => c.value || '').join('') || child.data?.uri || '';
+                        return `<a href="${child.data?.uri || '#'}" class="text-red-400 underline underline-offset-4">${label}</a>`;
+                    }
+                    return child.value || '';
+                }).join('');
+
+                if (node.nodeType === 'heading-2') return `<h2 class="text-2xl md:text-4xl font-black uppercase mt-10 mb-4">${text}</h2>`;
+                if (node.nodeType === 'heading-3') return `<h3 class="text-xl md:text-2xl font-black uppercase mt-8 mb-3 text-red-400">${text}</h3>`;
+                if (node.nodeType === 'paragraph') return text ? `<p class="mb-5 text-base md:text-lg font-light leading-relaxed text-gray-200">${text}</p>` : '';
+                if (node.nodeType === 'unordered-list') {
+                    return `<ul class="mb-6 space-y-2 text-gray-200">${(node.content || []).map(item => `<li class="pl-4 border-l border-red-700">${item.content?.flatMap(c => c.content || []).map(c => c.value || '').join('') || ''}</li>`).join('')}</ul>`;
+                }
+                if (node.nodeType === 'embedded-asset-block') {
+                    const url = node.data?.target?.fields?.file?.url;
+                    const title = node.data?.target?.fields?.title || '';
+                    const fileName = node.data?.target?.fields?.file?.fileName || '';
+                    if (/gemini/i.test(`${title} ${fileName} ${url || ''}`)) return '';
+                    return url ? `<img src="https:${url}" class="w-full my-8 shadow-xl object-cover max-h-[640px]" alt="Story image">` : '';
+                }
+                return '';
+            }).join('');
+        }
+
+        async function renderStoryHub() {
+            setRoute({ story: 'hub' });
+            hero.classList.add('hidden');
+            totem.classList.add('hidden');
+            symbolWall.classList.add('hidden');
+            dropdown.classList.add('hidden');
+            storyDropdown.classList.add('hidden');
+            view.innerHTML = `
+                <article class="col-span-3 -mx-5 md:-mx-10 -mt-5 md:-mt-10 overflow-hidden bg-[#080707] text-gray-100">
+                    <section class="grid grid-cols-1 lg:grid-cols-[1.02fr_0.98fr] bg-black">
+                        <div class="flex flex-col justify-center p-7 md:p-12 lg:p-16 border-b lg:border-b-0 lg:border-r border-red-950/70">
+                            <p class="text-xs uppercase tracking-[0.42em] text-red-500 mb-5">AKASHURA / BRAND ORIGIN</p>
+                            <h1 class="text-4xl md:text-6xl xl:text-7xl font-black leading-[1.06] text-white">从喜欢开始，<br>做一把有性格的琴。</h1>
+                            <p class="mt-7 text-base md:text-lg leading-relaxed text-gray-300">AKASHURA 并不是一开始就被设定成一个完整的吉他品牌。它更像是把我一路以来真正喜欢的东西，慢慢放进同一个世界里。</p>
+                            <p class="mt-5 text-sm uppercase tracking-[0.22em] text-red-400">创造个性化声音，不走寻常路。</p>
+                        </div>
+                        <figure class="relative min-h-[430px] lg:min-h-[660px] bg-[#0d0b0a]">
+                            <img src="assets/brand-story-yaksha-origin.webp" class="absolute inset-0 w-full h-full object-cover object-center" alt="夜叉与紫色 AKASHURA 电吉他，浮世绘神怪世界中的品牌形象" decoding="async">
+                            <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 to-transparent px-6 pt-20 pb-5 text-xs tracking-[0.16em] text-white/80">夜叉 · 紫色 Super Strat · AKASHURA 的幻想与声音</figcaption>
+                        </figure>
+                    </section>
+                    <section class="max-w-5xl mx-auto px-6 py-12 md:px-12 md:py-20">
+                        <div class="grid grid-cols-1 md:grid-cols-[180px_1fr] gap-5 md:gap-12">
+                            <p class="text-xs uppercase tracking-[0.28em] text-red-500 md:pt-2">灵感的起点</p>
+                            <div class="space-y-5 text-base md:text-lg leading-[1.9] text-gray-300">
+                                <p>我喜欢电子游戏、日本漫画、重金属、摇滚乐，也一直很着迷那些带着强烈个性的视觉文化。像是《战神》里混沌之刃那种锐利、带武器感的轮廓，日本百鬼夜行、浮世绘的线条与色彩，腥红、鲜红的视觉张力，还有《孔雀王》那种神怪、宗教、妖异与战斗交织的气氛。</p>
+                                <p>这些东西看起来彼此不同，但对我来说，它们其实都有一个共通点——很有性格。</p>
+                                <p>所以当我开始构思自己的电吉他时，我不想做一把只是“规格正确”的琴。我希望它第一眼就能让人记住。</p>
+                                <p>琴头最早的灵感，就来自我很喜欢的《战神》混沌之刃。不是直接去复制它，而是把那种刀刃、战斗、速度、危险感，重新转化成属于吉他的线条。</p>
+                            </div>
+                        </div>
+                        <div class="my-12 md:my-16 border-y border-white/15 py-8 md:py-10 text-center">
+                            <p class="text-xs uppercase tracking-[0.32em] text-red-500 mb-4">THE FIRST IMPRESSION</p>
+                            <p class="text-2xl md:text-4xl font-black leading-snug text-white">我不想做一把只是“规格正确”的琴。<br>我希望它第一眼就能让人记住。</p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-[180px_1fr] gap-5 md:gap-12">
+                            <p class="text-xs uppercase tracking-[0.28em] text-red-500 md:pt-2">名字慢慢长出来</p>
+                            <div class="space-y-5 text-base md:text-lg leading-[1.9] text-gray-300">
+                                <p>品牌名称也是同样的方式慢慢长出来。我一直很喜欢“赤”这个字。日文里的 AKA，就是赤、红、鲜明的意思；而我也一直很喜欢阿修罗这种传统神话角色。</p>
+                                <p>当 AKA 和 ASHURA 放在一起，AKASHURA 就出现了。那一刻其实很自然。红色、火焰、修罗、执念、战斗、艺术、音乐，这些原本散落在我心里的东西，好像终于有了一个共同的名字。</p>
+                                <p>后来，AKASHURA 又慢慢长出了赤红修罗、夜叉、神器、不同系列，最后变成现在这个吉他宇宙。</p>
+                            </div>
+                        </div>
+                        <div class="my-12 md:my-16 border-l-2 border-red-700 pl-6 md:pl-10">
+                            <p class="text-xs uppercase tracking-[0.32em] text-red-500 mb-5">在吉他修行中，燃烧的赤红之火</p>
+                            <div class="space-y-5 text-base md:text-lg leading-[1.9] text-gray-300">
+                                <p>音乐，是世界上最苦涩也最甜美的修行。每一位拿起乐器的人，都是孤独的行者；每一次艰难的推音、每一段被反复咀嚼的乐句，其实都是在与自我进行一场无声的战斗。</p>
+                                <p>在追逐音乐梦想的旅途中，James Chiang 与永声总经理申勇看见亚洲音乐的蓬勃，也看见一个遗憾：我们为什么不能拥有一个真正属于这里，并且能够与世界对话的品牌？这不仅是一份商业上的契合，更是一场关于文化与产品的远征。于是，“Akashura 赤红修罗”诞生了。</p>
+                                <p>赤红，是指尖摩擦出的火光，是不被世俗磨灭的炽热初心；修罗，是为了追求极致，在艰苦修行中历经磨难却依然强悍、不服输的战斗灵魂。</p>
+                                <p>AKASHURA 不想再做一把便宜的复古复制品。市场已经不缺另一把仿古琴，玩家真正需要的是合理的价位、稳定的手感、清楚的定位，以及一把有自己脾气的乐器。</p>
+                                <p>新世代玩家不只想买规格，也想买一种身份。吉他要能拍照、能上短影音、能站上舞台，也要真的好弹、好录、好改、好带走。视觉是玩家愿意分享的理由；机能则是每次排练、录音、演出都能感受到的价值。</p>
+                                <p>因此，AKASHURA 的故事沿着品牌宣言、设计语言、产品开发与世界观视觉持续延伸。赤红修罗、女性夜叉、浮世绘纸本、黑曜与金色硬件，都会回到同一个核心：让产品不只是商品，而是角色。每一个系列都应该能变成 Demo、短片、封面视觉与舞台造型。</p>
+                                <p>AKASHURA 的故事不是写在纸上的营销文案，而是写在每一把琴的轮廓、配色、手感与声音里。当你握住 AKASHURA 的那一刻，修行即刻开始。</p>
+                            </div>
+                        </div>
+                        <div class="my-12 grid grid-cols-1 md:grid-cols-3 gap-px bg-red-950 border border-red-950">
+                            <div class="bg-[#0c0909] p-6 md:p-8"><p class="text-xs uppercase tracking-[0.28em] text-red-500 mb-3">01 / RED</p><p class="font-black text-xl text-white">颜色与意志</p><p class="mt-3 text-sm leading-relaxed text-gray-400">鲜明的红、火焰般的生命力，以及不轻易熄灭的热情。</p></div>
+                            <div class="bg-[#0c0909] p-6 md:p-8"><p class="text-xs uppercase tracking-[0.28em] text-red-500 mb-3">02 / SHURA</p><p class="font-black text-xl text-white">神话与战斗</p><p class="mt-3 text-sm leading-relaxed text-gray-400">执念、冲突、修练，也是不停向前的力量。</p></div>
+                            <div class="bg-[#0c0909] p-6 md:p-8"><p class="text-xs uppercase tracking-[0.28em] text-red-500 mb-3">03 / SOUND</p><p class="font-black text-xl text-white">角色与音乐</p><p class="mt-3 text-sm leading-relaxed text-gray-400">让视觉、乐器和演奏者的个性进入同一个世界。</p></div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-[180px_1fr] gap-5 md:gap-12">
+                            <p class="text-xs uppercase tracking-[0.28em] text-red-500 md:pt-2">先看见气质</p>
+                            <div class="space-y-5 text-base md:text-lg leading-[1.9] text-gray-300">
+                                <p>我以前本身就是从事艺术创作的，所以在看一把吉他的时候，我很难只看木材、拾音器或硬件。</p>
+                                <p>我会去看比例、线条、颜色、气质，也会去想：这把琴拿在一个人手上的时候，像不像他自己？它有性格吗？它能不能让人产生一种“我想拿起来”的冲动？</p>
+                            </div>
+                        </div>
+                        <div class="my-12 md:my-16 bg-red-950/55 border-y border-red-800/60 px-7 py-9 md:px-12 md:py-12">
+                            <p class="text-xs uppercase tracking-[0.32em] text-red-400 mb-5">A GUITAR IS A BEGINNING</p>
+                            <p class="text-2xl md:text-4xl font-black leading-snug text-white">因为说到底，我们很多人最初拿起电吉他的时候，都还只是个孩子。</p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-[180px_1fr] gap-5 md:gap-12">
+                            <p class="text-xs uppercase tracking-[0.28em] text-red-500 md:pt-2">最初喜欢的理由</p>
+                            <div class="space-y-5 text-base md:text-lg leading-[1.9] text-gray-300">
+                                <p>可能是第一次看到舞台上的吉他手，第一次听到一段让自己全身起鸡皮疙瘩的 Solo，第一次觉得原来六条弦也可以这么有力量。</p>
+                                <p>那时我们不懂规格，不懂木材，不懂音箱，不懂效果器。我们只是单纯地觉得：<strong class="text-red-400">电吉他很酷。</strong></p>
+                                <p>然后就很想拥有一把，很想把它背在身上，很想弹出自己心里想象的声音。</p>
+                                <p>很多年过去，我们学会了更多技巧，也开始懂器材、懂音色、懂演奏，但我一直觉得，那个最早想拿起电吉他的孩子，其实从来没有真的消失，只是长大以后，我们常常忘了他。</p>
+                                <p>AKASHURA 想保留的，就是那个感觉。不是叫人永远停留在青春，也不是刻意怀旧。而是希望当一个人再次拿起 AKASHURA 的吉他时，还能重新想起：<strong class="text-white">我当初为什么会喜欢上电吉他？</strong></p>
+                                <p>也许是因为自由，也许是因为反叛，也许是因为舞台，也许只是因为那一刻，真的觉得它帅得不得了。而那份冲动，其实就是很多音乐故事真正开始的地方。</p>
+                            </div>
+                        </div>
+                        <div class="my-12 md:my-16 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                            <div class="space-y-4 text-base md:text-lg leading-[1.9] text-gray-300">
+                                <p class="text-xs uppercase tracking-[0.32em] text-red-500">FROM IMAGE TO INSTRUMENT</p>
+                                <h2 class="text-3xl md:text-4xl font-black leading-tight text-white">让艺术真正进入一把琴。</h2>
+                                <p>AKASHURA 希望做的，就是把这份最初的喜欢，和我对艺术、漫画、神怪文化、重金属与摇滚的审美重新放进一把琴里。</p>
+                            </div>
+                            <div class="border-l-2 border-red-700 pl-6 md:pl-9 text-lg md:text-xl leading-relaxed text-gray-200">
+                                <p>我希望它不只是工具，也不只是规格表上的数字，而是一把你会想一直看着它、拿起它、带上舞台，甚至很多年以后仍然记得自己第一次看到它时感觉的吉他。</p>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-[180px_1fr] gap-5 md:gap-12">
+                            <p class="text-xs uppercase tracking-[0.28em] text-red-500 md:pt-2">自己的声音</p>
+                            <div class="space-y-5 text-base md:text-lg leading-[1.9] text-gray-300">
+                                <p>就像赤红修罗一样，一路征战，一路修练，一路把自己的声音打出去。但真正重要的，并不是最后变成谁，而是有一天你终于发现：你已经不需要再像任何人。</p>
+                                <p>你有了自己的声音。而那个曾经第一次拿起电吉他的孩子，也终于弹出了属于自己的东西。</p>
+                            </div>
+                        </div>
+                    </section>
+                    <footer class="bg-[#050404] border-t border-red-950 px-6 py-12 md:px-12 md:py-16 text-center text-white">
+                        <p class="text-xs uppercase tracking-[0.4em] text-red-500 mb-4">AKASHURA GUITARS</p>
+                        <p class="text-2xl md:text-4xl font-black">创造个性化声音，不走寻常路。</p>
+                    </footer>
+                </article>
+            `;
+        }
+
+        async function renderStory(storyId) {
+            setRoute({ story: storyId });
+            hero.classList.add('hidden');
+            totem.classList.add('hidden');
+            symbolWall.classList.add('hidden');
+            dropdown.classList.add('hidden');
+            storyDropdown.classList.add('hidden');
+            const data = await client.getEntry(storyId);
+            const fields = data.fields;
+            const content = renderRichText(fields.storyBox?.content || []);
+
+            view.innerHTML = `
+                <article class="col-span-3 max-w-5xl mx-auto bg-black/75 border border-white/10 shadow-2xl backdrop-blur-sm overflow-hidden">
+                    <div class="relative min-h-[320px] md:min-h-[460px] bg-black">
+                        <img src="${getStoryHeroImage()}" class="absolute inset-0 w-full h-full object-cover opacity-70" alt="AKSHURA 吉他故事横幅">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+                        <div class="absolute left-6 right-6 bottom-6 md:left-10 md:right-10 md:bottom-10">
+                            <button onclick="renderStoryHub()" class="mb-5 text-xs uppercase tracking-[0.28em] text-red-400 hover:text-white">品牌故事</button>
+                            <h1 class="text-3xl md:text-6xl font-black uppercase leading-tight">${fields.brandStory || '品牌故事'}</h1>
+                        </div>
+                    </div>
+                    <div class="p-7 md:p-12">
+                        ${content || '<p class="text-gray-300 leading-relaxed">这篇故事已经建立，内容可以继续从 Contentful 补齐。</p>'}
+                    </div>
+                </article>
+            `;
+        }
+
+        async function renderNews() {
+            setRoute({ news: '1' });
+            hero.classList.add('hidden');
+            totem.classList.add('hidden');
+            symbolWall.classList.add('hidden');
+            dropdown.classList.add('hidden');
+            storyDropdown.classList.add('hidden');
+
+            try {
+                const data = await client.getEntries({
+                    content_type: 'news',
+                    order: '-fields.date'
+                });
+
+                if (data.items.length === 0) {
+                    view.innerHTML = '<p class="col-span-3 text-center uppercase">目前还没有消息。</p>';
+                    return;
+                }
+
+                view.innerHTML = `
+                    <section class="col-span-3 mb-2">
+                        <p class="text-xs uppercase tracking-[0.4em] text-red-500 mb-3">Akashura 快讯</p>
+                        <h1 class="text-4xl md:text-6xl font-black uppercase leading-none">来自工作室的消息</h1>
+                    </section>
+                    ${data.items.map(item => {
+                    const fields = item.fields;
+                    const imageUrl = getNewsImageUrl(fields);
+                    const dateText = fields.date ? new Date(fields.date).toLocaleDateString('zh-TW', {
+                        year: 'numeric',
+                        month: 'long',
+                        day: 'numeric'
+                    }) : '';
+
+                    return `
+                        <article class="bg-black/85 p-6 shadow-lg text-white border border-white/10">
+                            ${imageUrl ? `<img src="${imageUrl}" class="w-full h-56 object-cover mb-5" alt="${fields.title || '消息图片'}">` : '<img src="assets/custom-shop-altar.svg" class="w-full h-56 object-cover mb-5 bg-black" alt="Akashura 工作室视觉图">'}
+                            ${dateText ? `<p class="text-xs uppercase tracking-widest text-red-600 mb-3">${dateText}</p>` : ''}
+                            <h2 class="text-2xl font-bold uppercase text-gray-100 mb-4">${fields.title || '未命名消息'}</h2>
+                            <p class="text-gray-300 leading-relaxed">${fields.summary || ''}</p>
+                        </article>
+                    `;
+                }).join('')}
+                `;
+            } catch (err) {
+                console.error(err);
+                view.innerHTML = '<p class="col-span-3 text-center text-red-500 uppercase">消息载入失败。</p>';
+            }
+        }
+
+        async function renderContact() {
+            setRoute({ contact: '1' });
+            hero.classList.add('hidden');
+            totem.classList.add('hidden');
+            symbolWall.classList.add('hidden');
+            dropdown.classList.add('hidden');
+            storyDropdown.classList.add('hidden');
+            view.innerHTML = '<p class="col-span-3 text-center uppercase tracking-widest">聯絡資訊載入中...</p>';
+
+            try {
+                const response = await client.getEntries({
+                    content_type: 'siteContact',
+                    'fields.slug': 'main',
+                    include: 1,
+                    limit: 1
+                });
+                const data = response.items[0]?.fields || { enabled: true, heading: 'CONTACT' };
+                if (data.enabled === false) {
+                    view.innerHTML = '<p class="col-span-3 text-center uppercase tracking-widest">聯絡頁面目前未開放。</p>';
+                    return;
+                }
+
+                const instagram = safeHttpUrl(data.instagramUrl);
+                const facebook = safeHttpUrl(data.facebookUrl);
+                const qrFile = data.qrCode?.fields?.file?.url || '';
+                const qrUrl = qrFile && !qrFile.startsWith('http') ? `https:${qrFile}` : qrFile;
+                const methods = [
+                    data.email ? { label: 'Email', value: data.email, href: `mailto:${data.email}` } : null,
+                    data.phone ? { label: 'Phone', value: data.phone, href: `tel:${String(data.phone).replace(/[^+\d]/g, '')}` } : null,
+                    data.lineId ? { label: 'LINE / WeChat', value: data.lineId, href: '' } : null,
+                    instagram ? { label: 'Instagram', value: data.instagramUrl, href: instagram } : null,
+                    facebook ? { label: 'Facebook', value: data.facebookUrl, href: facebook } : null
+                ].filter(Boolean);
+
+                view.innerHTML = `
+                    <section class="col-span-3 bg-black/85 border border-red-950/70 shadow-2xl overflow-hidden">
+                        <div class="grid grid-cols-1 lg:grid-cols-[1.25fr_0.75fr]">
+                            <div class="p-7 md:p-12">
+                                <p class="text-xs uppercase tracking-[0.4em] text-red-500 mb-4">Contact / Collaboration</p>
+                                <h1 class="text-4xl md:text-7xl font-black uppercase leading-none text-white">${escapeText(data.heading || 'CONTACT')}</h1>
+                                ${data.description ? `<p class="mt-6 max-w-2xl whitespace-pre-line text-gray-300 leading-relaxed">${escapeText(data.description)}</p>` : ''}
+                                <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                    ${methods.map(method => {
+                                        const content = `<p class="text-[10px] uppercase tracking-[0.28em] text-red-500 mb-2">${method.label}</p><p class="font-bold break-words text-white">${escapeText(method.value)}</p>`;
+                                        return method.href
+                                            ? `<a href="${escapeText(method.href)}" ${method.href.startsWith('http') ? 'target="_blank" rel="noopener noreferrer"' : ''} class="block border border-white/10 bg-black/60 p-5 hover:border-red-700 transition">${content}</a>`
+                                            : `<div class="border border-white/10 bg-black/60 p-5">${content}</div>`;
+                                    }).join('') || '<p class="text-sm text-gray-400">聯絡方式整理中。</p>'}
+                                </div>
+                                ${data.address ? `<div class="mt-5 border-l-4 border-red-700 pl-5"><p class="text-[10px] uppercase tracking-[0.28em] text-red-500 mb-2">Address</p><p class="whitespace-pre-line text-gray-300">${escapeText(data.address)}</p></div>` : ''}
+                            </div>
+                            <aside class="bg-red-950/40 text-white p-7 md:p-10 flex flex-col items-center justify-center text-center min-h-[420px]">
+                                ${qrUrl ? `<img src="${escapeText(qrUrl)}" class="w-full max-w-[290px] aspect-square object-contain bg-white p-4 shadow-2xl" alt="AKASHURA contact QR Code">` : '<div class="w-full max-w-[290px] aspect-square border border-white/20 grid place-items-center text-xs uppercase tracking-widest">QR Code</div>'}
+                                ${data.qrDescription ? `<p class="mt-6 whitespace-pre-line text-sm leading-relaxed text-gray-200">${escapeText(data.qrDescription)}</p>` : ''}
+                            </aside>
+                        </div>
+                    </section>`;
+            } catch (error) {
+                console.error(error);
+                view.innerHTML = '<p class="col-span-3 text-center text-red-500 uppercase">聯絡資訊載入失敗。</p>';
+            }
+        }
+
+        function artistLinkedImageUrl(asset) {
+            const rawUrl = asset?.fields?.file?.url || '';
+            if (!rawUrl) return '';
+            return rawUrl.startsWith('http') || rawUrl.startsWith('/') ? rawUrl : `https:${rawUrl}`;
+        }
+
+        async function fetchArtistEntries() {
+            try {
+                const response = await client.getEntries({ content_type: 'artist', include: 2, limit: 100 });
+                return response.items
+                    .filter(item => item.fields?.enabled !== false)
+                    .sort((a, b) => (Number(a.fields?.order) || 999) - (Number(b.fields?.order) || 999));
+            } catch (error) {
+                const status = error?.response?.status || error?.status;
+                if (status === 400) return [];
+                throw error;
+            }
+        }
+
+        async function renderArtistHub() {
+            setRoute({ artists: '1' });
+            hero.classList.add('hidden');
+            totem.classList.add('hidden');
+            symbolWall.classList.add('hidden');
+            dropdown.classList.add('hidden');
+            storyDropdown.classList.add('hidden');
+            view.innerHTML = '<p class="col-span-3 text-center uppercase tracking-widest">Artists 載入中…</p>';
+            try {
+                const artists = await fetchArtistEntries();
+                view.innerHTML = `
+                    <section class="col-span-3 mb-3">
+                        <p class="text-xs uppercase tracking-[0.42em] text-red-500 mb-3">AKASHURA Artists / Endorsers</p>
+                        <h1 class="text-4xl md:text-7xl font-black uppercase leading-none text-white">ARTISTS</h1>
+                        <p class="mt-5 max-w-2xl text-gray-300 leading-relaxed">認識與 AKASHURA 一起創造聲音、舞台與角色的演奏者。</p>
+                    </section>
+                    ${artists.map(item => {
+                        const fields = item.fields || {};
+                        const mainUrl = artistLinkedImageUrl(fields.mainImage);
+                        return `
+                            <button onclick="renderArtistDetail('${escapeText(fields.slug || item.sys.id)}')" class="group col-span-3 md:col-span-1 text-left bg-black/85 border border-red-950/70 overflow-hidden">
+                                <div class="aspect-[9/16] bg-black overflow-hidden">
+                                    ${mainUrl ? `<img src="${escapeText(mainUrl)}" class="w-full h-full object-contain object-center" alt="${escapeText(fields.name || 'AKASHURA Artist')}">` : ''}
+                                </div>
+                                <div class="p-6">
+                                    <p class="text-[10px] uppercase tracking-[0.3em] text-red-500">${escapeText(fields.role || 'AKASHURA Artist')}</p>
+                                    <h2 class="mt-2 text-2xl font-black uppercase text-white">${escapeText(fields.name || 'Unnamed Artist')}</h2>
+                                    ${fields.summary ? `<p class="mt-3 text-sm leading-relaxed text-gray-300">${escapeText(fields.summary)}</p>` : ''}
+                                </div>
+                            </button>`;
+                    }).join('') || '<p class="col-span-3 py-12 text-center text-gray-400">代言人資料準備中。</p>'}
+                `;
+            } catch (error) {
+                console.error(error);
+                view.innerHTML = '<p class="col-span-3 text-center text-red-500 uppercase">Artists 載入失敗。</p>';
+            }
+        }
+
+        async function renderArtistDetail(slug) {
+            setRoute({ artist: slug });
+            hero.classList.add('hidden');
+            totem.classList.add('hidden');
+            symbolWall.classList.add('hidden');
+            dropdown.classList.add('hidden');
+            storyDropdown.classList.add('hidden');
+            view.innerHTML = '<p class="col-span-3 text-center uppercase tracking-widest">Artist 載入中…</p>';
+            try {
+                const artists = await fetchArtistEntries();
+                const item = artists.find(entry => (entry.fields?.slug || entry.sys.id) === slug);
+                if (!item) {
+                    view.innerHTML = '<p class="col-span-3 text-center text-red-500 uppercase">找不到此代言人。</p>';
+                    return;
+                }
+                const fields = item.fields || {};
+                const images = [
+                    artistLinkedImageUrl(fields.mainImage),
+                    ...(Array.isArray(fields.gallery) ? fields.gallery.map(artistLinkedImageUrl) : []),
+                ].filter(Boolean).slice(0, 5);
+                view.innerHTML = `
+                    <article class="col-span-3 bg-black/90 border border-red-950/70 overflow-hidden">
+                        <div class="grid grid-cols-1 lg:grid-cols-[0.82fr_1.18fr]">
+                            <div class="bg-black p-4 md:p-7">
+                                <div class="aspect-[9/16] overflow-hidden bg-black">
+                                    ${images[0] ? `<img id="artist-main-photo" src="${escapeText(images[0])}" class="w-full h-full object-contain object-center" alt="${escapeText(fields.name || 'Artist')}">` : ''}
+                                </div>
+                                ${images.length > 1 ? `
+                                    <div class="mt-4 grid grid-cols-5 gap-2">
+                                        ${images.map((url, index) => `<button onclick="switchArtistPhoto('${escapeText(url)}', this)" class="artist-thumb ${index === 0 ? 'ring-2 ring-red-600' : ''} aspect-[9/16] bg-black overflow-hidden"><img src="${escapeText(url)}" class="w-full h-full object-contain object-center" alt="Artist photo ${index + 1}"></button>`).join('')}
+                                    </div>` : ''}
+                            </div>
+                            <div class="p-7 md:p-12 bg-gradient-to-br from-black via-black to-red-950/50 flex flex-col justify-center">
+                                <button onclick="renderArtistHub()" class="self-start mb-8 text-xs uppercase tracking-[0.28em] text-gray-400 hover:text-red-500">← Artists</button>
+                                <p class="text-xs uppercase tracking-[0.4em] text-red-500 mb-4">${escapeText(fields.role || 'AKASHURA Artist')}</p>
+                                <h1 class="text-4xl md:text-7xl font-black uppercase leading-none text-white">${escapeText(fields.name || 'Artist')}</h1>
+                                ${fields.summary ? `<p class="mt-6 text-lg font-bold leading-relaxed text-red-200">${escapeText(fields.summary)}</p>` : ''}
+                                ${fields.biography ? `<div class="mt-7 whitespace-pre-line text-gray-300 leading-relaxed">${escapeText(fields.biography)}</div>` : ''}
+                            </div>
+                        </div>
+                    </article>`;
+            } catch (error) {
+                console.error(error);
+                view.innerHTML = '<p class="col-span-3 text-center text-red-500 uppercase">Artist 載入失敗。</p>';
+            }
+        }
+
+        function switchArtistPhoto(url, button) {
+            const mainPhoto = document.getElementById('artist-main-photo');
+            if (!mainPhoto) return;
+            mainPhoto.src = url;
+            document.querySelectorAll('.artist-thumb').forEach(item => item.classList.remove('ring-2', 'ring-red-600'));
+            button.classList.add('ring-2', 'ring-red-600');
+        }
+
+        initNav();
+        
+        const urlParams = new URLSearchParams(window.location.search);
+        const storyParam = urlParams.get('story');
+        const newsParam = urlParams.get('news');
+        const contactParam = urlParams.get('contact');
+        const artistsParam = urlParams.get('artists');
+        const artistParam = urlParams.get('artist');
+        const familyParam = urlParams.get('family');
+        const familySlugParam = urlParams.get('familySlug');
+        const catParam = urlParams.get('cat');
+        const seriesParam = urlParams.get('series');
+        const subseriesParam = urlParams.get('subseries');
+        if (storyParam === 'hub') {
+            renderStoryHub();
+        } else if (storyParam) {
+            renderStory(storyParam);
+        } else if (newsParam) {
+            renderNews();
+        } else if (contactParam) {
+            renderContact();
+        } else if (artistParam) {
+            renderArtistDetail(artistParam);
+        } else if (artistsParam) {
+            renderArtistHub();
+        } else if (familySlugParam) {
+            renderProductFamilyBySlug(familySlugParam);
+        } else if (familyParam) {
+            renderProductFamily(familyParam);
+        } else if (catParam) {
+            renderSeries(catParam);
+        } else if (seriesParam) {
+            renderSubSeries(seriesParam);
+        } else if (subseriesParam) {
+            renderProducts(subseriesParam);
+        } else {
+            renderHome();
+        }
+    </script>
+    <script src="english-i18n.js"></script>
+</body>
+</html>
