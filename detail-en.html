@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -31,6 +31,8 @@
             border-color: #dc2626;
         }
     </style>
+    <link rel="stylesheet" href="edition.css">
+    <script src="edition.js"></script>
 </head>
 <body class="bg-black text-white bg-[url('bgrond.jpg')] bg-fixed bg-cover bg-center">
 
@@ -53,8 +55,8 @@
                     <button onclick="toggleProducts()" class="hover:text-gray-400">PRODUCTS</button>
                     <div id="dropdown-menu" class="absolute right-0 mt-2 w-48 bg-black text-white border border-red-900/70 shadow-xl hidden p-2 z-50"></div>
                 </li>
-                <li class="text-gray-600 cursor-not-allowed">ARTISTS</li>
-                <li class="text-gray-600 cursor-not-allowed">CONTACT</li>
+                <li><a href="english.html?artists=1">ARTISTS</a></li>
+                <li><a href="english.html?contact=1">CONTACT</a></li>
             </ul>
         </div>
     </nav>
@@ -63,7 +65,7 @@
     <div id="brand-header" class="flex flex-col items-center justify-center py-1.5 bg-black shadow-sm border-b border-red-950 px-4">
         <div class="w-[85%] md:w-[45%] max-w-[650px] flex flex-col items-center">
             <div id="brand-logo-container" class="w-full flex justify-center mb-0">
-                <img id="brand-image" src="logo.png" alt="Akashura Guitars" class="w-full h-auto object-contain invert sepia saturate-[900%] hue-rotate-[330deg] brightness-110 contrast-125">
+                <img id="brand-image" src="logo-formal.png" alt="Akashura Guitars" class="w-full h-auto object-contain invert sepia saturate-[900%] hue-rotate-[330deg] brightness-110 contrast-125">
             </div>
             <h1 id="brand-title" class="text-4xl md:text-5xl font-extrabold tracking-widest text-white uppercase hidden">Akashura Guitars</h1>
             <p id="brand-slogan" class="w-full text-center text-[9px] md:text-xs text-red-400 font-light uppercase mt-1 tracking-[0.26em] md:tracking-[0.43em] whitespace-nowrap pl-[0.26em] md:pl-[0.43em]">Built for Your Own Sound</p>
@@ -82,11 +84,11 @@
     </div>
 
     <script>
-        const client = contentful.createClient({
+        const client = localCatalog(contentful.createClient({
             space: 'w2up5vfofaou',
             environment: 'codex',
             accessToken: 'VGNRIRnLauegwmjZqzrm5zlceDtZt1Tq42PWr8Oh2Co'
-        });
+        }));
 
         const dropdown = document.getElementById('dropdown-menu');
         const storyDropdown = document.getElementById('story-dropdown');
@@ -110,25 +112,25 @@
                 dropdown.innerHTML = familyData.items.map(family => `
                     <a href="english.html?family=${family.sys.id}" class="block px-4 py-3 hover:bg-red-950/60">
                         <span class="block text-[10px] uppercase tracking-[0.25em] text-red-500">${family.fields.slug || family.fields.name}</span>
-                        <span class="block pt-1 text-sm font-black text-white">${family.fields.name || '产品大类'}</span>
+                        <span class="block pt-1 text-sm font-black text-white">${family.fields.name || 'Product Family'}</span>
                     </a>
                 `).join('');
-                if (!dropdown.innerHTML) dropdown.innerHTML = '<p class="px-4 py-2 text-xs text-gray-500">数据库尚未建立产品架构</p>';
+                if (!dropdown.innerHTML) dropdown.innerHTML = '<p class="px-4 py-2 text-xs text-gray-500">The product architecture has not been published yet.</p>';
                 
                 const storyData = await client.getEntries({ content_type: 'story' });
                 storyDropdown.innerHTML = `
                     <a href="english.html?story=hub" class="block px-4 py-3 hover:bg-red-950/60">
                         <span class="block text-[10px] uppercase tracking-[0.25em] text-red-500">Story</span>
-                        <span class="block pt-1 text-sm font-black text-white">故事总览</span>
+                        <span class="block pt-1 text-sm font-black text-white">All Stories</span>
                     </a>
                 ` + storyData.items.map(s => `
-                    <a href="english.html?story=${s.sys.id}" class="block px-4 py-2 hover:bg-red-950/60 uppercase text-sm">${s.fields.brandStory || '品牌故事'}</a>
+                    <a href="english.html?story=${s.sys.id}" class="block px-4 py-2 hover:bg-red-950/60 uppercase text-sm">${s.fields.brandStory || 'Brand Story'}</a>
                 `).join('');
                 
                 const siteData = await client.getEntries({ content_type: 'siteSettings', include: 1 });
                 if (siteData.items.length > 0) {
                     const fields = siteData.items[0].fields;
-                    if (fields.brandName) brandImage.src = 'https:' + fields.brandName.fields.file.url;
+                    
                     brandSlogan.textContent = 'Built for Your Own Sound';
                 }
             } catch (err) { console.error(err); }
@@ -136,28 +138,29 @@
         syncNav();
 
         const params = new URLSearchParams(window.location.search);
+        function escapeText(value) { return String(value ?? '').replace(/[&<>'"]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char])); }
         const productId = params.get('id');
 
         async function fetchDetail() {
             try {
                 const entry = await client.getEntry(productId);
                 const fields = entry.fields;
-                let imageHtml = fields.image?.map(img => `<img src="https:${img.fields.file.url}" class="w-full h-auto max-h-[600px] object-contain mb-4 bg-zinc-950" alt="${escapeText(fields.title || 'Akashura electric guitar')}">`).join('') || '';
+                let imageHtml = fields.image?.filter(img => img?.fields?.file?.url).map(img => `<img src="https:${img.fields.file.url}" class="w-full h-auto max-h-[600px] object-contain mb-4 bg-zinc-950" alt="${escapeText(fields.title || 'Akashura electric guitar')}">`).join('') || '';
 
                 document.getElementById('detail-view').innerHTML = `
                     ${imageHtml}
                     <h1 class="text-4xl font-bold mb-4 uppercase tracking-tight text-white">${fields.title}</h1>
                     <div class="w-16 h-1 bg-red-700 mb-6"></div>
-                    <p class="text-gray-300 whitespace-pre-line leading-relaxed text-lg mb-10">${fields.description || '目前没有产品说明。'}</p>
+                    <p class="text-gray-300 whitespace-pre-line leading-relaxed text-lg mb-10">${fields.description || 'No product description is available yet.'}</p>
                     <a href="english.html" class="inline-block px-8 py-3 bg-red-700 text-white text-sm uppercase tracking-widest hover:bg-red-600 transition rounded-none">Back to Products</a>
                 `;
             } catch (err) {
-                document.getElementById('detail-view').innerHTML = '<p class="text-red-500">产品资料载入失败。</p>';
+                document.getElementById('detail-view').innerHTML = '<p class="text-red-500">Product details could not be loaded.</p>';
             }
         }
         fetchDetail();
     </script>
-    <script src="english-i18n.js?v=20261214-2"></script>
+    <script src="english-i18n.js?v=1215b"></script>
 </body>
 </html>
 

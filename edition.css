@@ -1,0 +1,24 @@
+body {font-family:system-ui,"PingFang TC","Microsoft JhengHei",sans-serif}
+#mode-switcher {width:min(94vw,360px);display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+#mode-switcher a {min-width:0;padding:10px 3px;white-space:nowrap;font-size:11px;letter-spacing:.09em;font-weight:600}
+#mode-switcher a:hover, #mode-switcher a:focus-visible {outline:1px solid currentColor;outline-offset:2px}
+nav ul {font-weight:600;letter-spacing:.055em}
+#content-view :is(h1,h2,h3),#detail-view h1 {text-wrap:balance;overflow-wrap:anywhere;line-height:1.17}
+#content-view p,#detail-view p {text-wrap:pretty;overflow-wrap:anywhere}
+#content-view p:not(.uppercase),#detail-view p {line-height:1.8}
+#detail-view h1 {font-size:clamp(1.45rem,3.3vw,2.65rem);letter-spacing:-.02em}
+#detail-view p {font-size:clamp(.94rem,1.4vw,1.08rem)}
+#home-product-grid a {display:flex;flex-direction:column}
+#home-product-grid a h3 {font-size:clamp(1rem,1.6vw,1.3rem);letter-spacing:.01em}
+html[lang=en] #content-view h2 {letter-spacing:-.025em}
+html[lang=en] #content-view figcaption span+span {display:none}
+@media(max-width:767px){
+ #content-view{grid-template-columns:minmax(0,1fr)}
+ #content-view>*{grid-column:1/-1;min-width:0}
+ #content-view h1,#content-view h2{font-size:clamp(1.4rem,6.4vw,2rem)}
+ #hero-section:has(img[src*="shura-site-bg"]){min-height:0;aspect-ratio:16/7}
+ #hero-section img[src*="shura-site-bg"]{object-fit:contain}
+ nav ul{letter-spacing:0}
+ #brand-slogan{letter-spacing:.18em}
+ #dropdown-menu,#story-dropdown{position:fixed;left:4vw;right:4vw;width:auto;top:2.5rem}
+}

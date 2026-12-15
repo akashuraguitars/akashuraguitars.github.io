@@ -1,5 +1,33 @@
 (function () {
     const exact = new Map([
+        ['Body Material: 桃花心木','Body Material: Mahogany'],
+        ['Body Material: Alder + 贴皮面板','Body Material: Alder with veneer top'],
+        ['Neck Material: 烤枫木 + 碳纤加固','Neck Material: Roasted maple with carbon-fiber reinforcement'],
+        ['Neck Material: 烤枫木 + 碳纤补强','Neck Material: Roasted maple with carbon-fiber reinforcement'],
+        ['Fingerboard Material: 科技乌木','Fingerboard Material: Engineered ebony'],
+        ['Fingerboard Material: 烤枫木或科技乌木','Fingerboard Material: Roasted maple or engineered ebony'],
+        ['Bridge: Wilkinson VS100N (国产平替)','Bridge: Wilkinson VS100N (domestic alternative)'],
+        ['Configuration: 双双','Configuration: HH'],
+        ['Controls: 1 音量 / 1 音色 / 五段切换','Controls: 1 volume, 1 tone, 5-way selector'],
+        ['Controls: 1 音量 / 1 音色 / 拉起可切单','Controls: 1 volume, 1 tone, push-pull coil split'],
+        ['HSS 泛用配置，保留 Strat 系的速度与亮度。','Versatile HSS layout with a bright, fast response.'],
+        ['Body Material: Alder + 贴皮面板','Body Material: Alder with veneer top'],
+        ['Special: EVO 系列, 高辨识度视觉面板','Special: KARMIC INFERNO, a distinctive graphic top'],
+        ['Special: Chaos of Blade 高阶系列, 强化面板与拾音器配置','Special: HEAVENSCORCH flagship build with upgraded top and pickups'],
+        ['YAKSHA 插图补充：夜叉与黑玫瑰','YAKSHA Illustration: Yaksha and Black Roses'],
+        ['品牌插图更新：浮世绘战场语气','Brand Illustration: Ukiyo-e Battlefield'],
+        ['赤红修罗视觉延伸','Crimson Shura Visual Expansion'],
+        ['修罗世界观横幅更新','Shura World Banner Updated'],
+        ['夜叉现身，蓝焰开弦','Yaksha Appears, Blue Flame on the Strings'],
+        ['Chaos of Blade 正式配色上架','HEAVENSCORCH Colorways Released'],
+        ['浮世绘波浪纸本底图归档','Ukiyo-e Wave and Paper Texture Archived'],
+        ['浮世绘双琴战场图归档','Dual-Guitar Battlefield Artwork Archived'],
+        ['AKSHURA 长横幅视觉素材加入','AKASHURA Wide Banner Added'],
+        ['刀锋系列横幅素材整理','Blade Series Banner Prepared'],
+        ['网站素材更新：赤红修罗视觉加入新闻区','Website Update: Crimson Shura Artwork Added'],
+        ['雙核心樂團｜主奏吉他・聲景設計','Dual-Core Band | Lead Guitar and Soundscape Design'],
+        ['月影夜叉（YASHA)','Moonshadow Yaksha (YASHA)'],
+        ['雙核心樂團｜主奏吉他・舞台核心','Dual-Core Band | Lead Guitar and Stage Presence'],
         ['一眼认出的角色感', 'A Character You Recognize Instantly'],
         ['让琴身、琴头与配色形成完整识别，不靠通用外型抢存在感。', 'Body, headstock and color work as one identity, without relying on a generic silhouette.'],
         ['为真实演奏而设计', 'Designed for Real Players'],
@@ -179,6 +207,30 @@
     ]);
 
     const fragments = [
+        ['贴皮面板与 HH 可切单配置，强化舞台辨识度与现代重型弹性。','A figured veneer and split-coil humbuckers offer a wide range of tones for modern metal.'],
+        ['贴皮面板与 HH 可切单，舞台辨识度更高','Figured veneer and split-coil humbuckers'],
+        ['高对比主奏配色，保留 Modern 的双线圈切换弹性','High-contrast finish with switchable humbuckers'],
+        ['Modern 规格的亮色提案，适合流行与融合乐手','A bright finish for pop and fusion players'],
+        ['干净外观的工作琴，重点放在稳定与反应','A clean finish and a responsive feel'],
+        ['HSS 泛用平台，保留 Strat 系的速度与亮度','Versatile HSS layout with a bright attack'],
+        ['HSS 泛用配置，保留 Strat 系的速度与亮度。','A versatile HSS layout with a bright attack.'],
+        ['假产品 / 结构测试。五弦金属取向 Bass，黑红渐层琴身、双 Humbucker Bass 拾音器，低频厚度与高速清晰度并重。','Concept model. Five-string metal bass with a black-to-red burst and two humbuckers.'],
+        ['假产品 / 结构测试。四弦现代融合 Bass，深青到黑色渐层、Soapbar 拾音器，快速反应与清晰颗粒感。','Concept model. Four-string fusion bass with a teal-to-black burst and soapbar pickups.'],
+        ['Chaos of Blade 高阶系列, 强化面板与拾音器配置','HEAVENSCORCH, upgraded top and pickups'],
+        ['EVO 系列, 高辨识度视觉面板','KARMIC INFERNO, graphic top'],
+        ['赤刃五弦','Red Blade 5'],['青脉四弦','Teal Pulse 4'],['绯红','Crimson'],['靛蓝','Indigo'],['洋红','Magenta'],['薄荷','Mint'],['象牙','Ivory'],
+        ['烤枫木加碳纤补强琴颈','Carbon-reinforced roasted maple neck'],['烤枫木或科技乌木','Roasted maple or engineered ebony'],
+        ['桃花心木','Mahogany'],['絮状枫木','Quilted maple'],['主题贴皮','Graphic veneer'],['图纹面板','printed top'],['贴皮面板','veneer top'],
+        ['后段陶瓷双线圈','Ceramic bridge humbucker'],['中前段','middle and neck'],['碳纤补强','carbon reinforcement'],['三拼琴颈','three-piece neck'],
+        ['均 4 条线可切单双','both four-conductor with coil splitting'],['四芯可切单','four-conductor with coil splitting'],['拉起可切单','push/pull coil split'],
+        ['音量与音色控制','volume and tone controls'],['五段切换','five-way switch'],['音量钮','volume'],['音色钮','tone'],['音量','volume'],['音色','tone'],
+        ['规格颤音桥','tremolo'],['规格弦钮','tuners'],['规格桥系','bridge'],['上枕','nut'],['结构','construction'],['第 1 格','1st fret'],['到第 12 格','to 12th fret'],
+        ['格不锈钢 Jumbo','jumbo stainless steel frets'],['吋弦长','inch scale'],['吋复合弧度','inch compound radius'],['吋混合弧度','inch compound radius'],['陶瓷','ceramic'],
+        ['赤红修罗视觉延伸','Crimson Shura artwork'],['赤红修罗不只是品牌装饰，而是','Crimson Shura embodies '],
+        ['新一批 AKSHURA 浮世绘视觉素材已完成轻量化整理，本次以赤红修罗、电吉他与战场纹理作为主视觉，用于延展品牌的产品氛围。','The latest ukiyo-e artwork pairs Crimson Shura with electric guitars against a battlefield backdrop.'],
+        ['YAKSHA 的视觉方向更偏灵动、锋利与美型，让 STRAT 系列也拥有清楚角色。','Sharp lines and black roses give the YAKSHA guitars their distinctive silhouette.'],
+        ['不是另一把复古复制品，而是为现代舞台、录音与内容传播准备的 AKASHURA 角色型电吉他。','Explore AKASHURA finishes for stage and studio.'],
+        ['双琴与妖怪战场构图已转为 JPG 并加入素材库，可延伸为系列主视觉。','Two guitars face off in a battlefield of mythical creatures.'],
         ['修行 / ASCETIC PATH', 'ASCETIC PATH'],
         ['红莲业火 / KARMIC INFERNO', 'KARMIC INFERNO'],
         ['焚天 / HEAVENSCORCH', 'HEAVENSCORCH'],
@@ -282,13 +334,14 @@
         if (translated) {
             return value.replace(trimmed, translated);
         }
-        translated = value;
+        translated = value.replace(/^(Modern|Standard) \/ (\d+)\?/i, '$2\n').replace(/\?(?=Alder|Bolt-On|贴皮面板)/g,'\n');
         for (const [from, to] of fragments) translated = translated.split(from).join(to);
         translated = translated.replace(/(\d{4})年(\d{1,2})月(\d{1,2})日/g, (_, year, month, day) =>
             `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`
         );
         return translated;
     }
+    window.englishTranslate = translateValue;
 
     function translateRoot(root) {
         if (!root || root.nodeType !== Node.ELEMENT_NODE) return;

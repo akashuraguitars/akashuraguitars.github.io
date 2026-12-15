@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="zh-Hant">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>产品详情</title>
+    <title>產品詳情</title>
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=6">
     <link rel="shortcut icon" href="favicon.ico?v=6">
     <link rel="apple-touch-icon" href="assets/favicon-192.png?v=6">
@@ -27,10 +27,13 @@
             border-color: #dc2626;
         }
     </style>
+    <link rel="stylesheet" href="edition.css">
+    <script src="traditional.js"></script>
+    <script src="edition.js"></script>
 </head>
 <body class="bg-black text-white bg-[url('bgrond.jpg')] bg-fixed bg-cover bg-center">
 
-    <!-- 导航列 -->
+    <!-- 導航列 -->
     <nav class="bg-black text-white p-2 md:p-5 sticky top-0 z-50">
         <div class="w-full px-1 flex flex-wrap justify-center items-center text-[9px] md:text-sm uppercase font-light">
             <ul class="flex items-center text-[9px] md:text-sm uppercase font-light" style="gap: clamp(0.25rem, 3vw, 2rem);">
@@ -49,23 +52,23 @@
                     <button onclick="toggleProducts()" class="hover:text-gray-400">PRODUCTS</button>
                     <div id="dropdown-menu" class="absolute right-0 mt-2 w-48 bg-black text-white border border-red-900/70 shadow-xl hidden p-2 z-50"></div>
                 </li>
-                <li class="text-gray-600 cursor-not-allowed">ARTISTS</li>
-                <li class="text-gray-600 cursor-not-allowed">CONTACT</li>
+                <li><a href="shura.html?artists=1">ARTISTS</a></li>
+                <li><a href="shura.html?contact=1">CONTACT</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- 中间品牌区块：同步 index.html 大比例设计 -->
+    <!-- 中間品牌區塊：同步 index.html 大比例設計 -->
     <div id="brand-header" class="flex flex-col items-center justify-center py-1.5 bg-black shadow-sm border-b border-red-950 px-4">
         <div class="w-[85%] md:w-[45%] max-w-[650px] flex flex-col items-center">
             <div id="brand-logo-container" class="w-full flex justify-center mb-0">
-                <img id="brand-image" src="logo.png" alt="Akashura Guitars" class="w-full h-auto object-contain invert sepia saturate-[900%] hue-rotate-[330deg] brightness-110 contrast-125">
+                <img id="brand-image" src="logo-formal.png" alt="Akashura Guitars" class="w-full h-auto object-contain invert sepia saturate-[900%] hue-rotate-[330deg] brightness-110 contrast-125">
             </div>
             <h1 id="brand-title" class="text-4xl md:text-5xl font-extrabold tracking-widest text-white uppercase hidden">Akashura Guitars</h1>
             <p id="brand-slogan" class="w-full text-center text-[9px] md:text-xs text-red-400 font-light uppercase mt-1 tracking-[0.26em] md:tracking-[0.43em] whitespace-nowrap pl-[0.26em] md:pl-[0.43em]">Built for Your Own Sound</p>
-            <div id="mode-switcher" class="mt-3 flex items-center justify-center gap-2" aria-label="切换网站模式">
-                <a id="ukiyo-mode-link" class="mode-link" href="https://akashuraguitars.github.io/">浮世绘模式</a>
-                <a class="mode-link active" href="shura.html" aria-current="page">修罗模式</a>
+            <div id="mode-switcher" class="mt-3 flex items-center justify-center gap-2" aria-label="切換網站模式">
+                <a id="ukiyo-mode-link" class="mode-link" href="https://akashuraguitars.github.io/">浮世繪模式</a>
+                <a class="mode-link active" href="shura.html" aria-current="page">修羅模式</a>
                 <a id="english-mode-link" class="mode-link" href="https://akashuraguitars.github.io/detail-en.html">English</a>
             </div>
         </div>
@@ -73,16 +76,16 @@
 
     <div class="p-5 md:p-10">
         <div id="detail-view" class="max-w-6xl mx-auto bg-black/85 text-white p-6 md:p-8 shadow border border-red-950/70">
-            <p>正在载入产品资料...</p>
+            <p>正在載入產品資料...</p>
         </div>
     </div>
 
     <script>
-        const client = contentful.createClient({
+        const client = localCatalog(contentful.createClient({
             space: 'w2up5vfofaou',
             environment: 'codex',
             accessToken: 'VGNRIRnLauegwmjZqzrm5zlceDtZt1Tq42PWr8Oh2Co'
-        });
+        }));
 
         const dropdown = document.getElementById('dropdown-menu');
         const storyDropdown = document.getElementById('story-dropdown');
@@ -106,16 +109,16 @@
                 dropdown.innerHTML = familyData.items.map(family => `
                     <a href="shura.html?family=${family.sys.id}" class="block px-4 py-3 hover:bg-red-950/60">
                         <span class="block text-[10px] uppercase tracking-[0.25em] text-red-500">${family.fields.slug || family.fields.name}</span>
-                        <span class="block pt-1 text-sm font-black text-white">${family.fields.name || '产品大类'}</span>
+                        <span class="block pt-1 text-sm font-black text-white">${family.fields.name || '產品大類'}</span>
                     </a>
                 `).join('');
-                if (!dropdown.innerHTML) dropdown.innerHTML = '<p class="px-4 py-2 text-xs text-gray-500">数据库尚未建立产品架构</p>';
+                if (!dropdown.innerHTML) dropdown.innerHTML = '<p class="px-4 py-2 text-xs text-gray-500">資料庫尚未建立產品架構</p>';
                 
                 const storyData = await client.getEntries({ content_type: 'story' });
                 storyDropdown.innerHTML = `
                     <a href="shura.html?story=hub" class="block px-4 py-3 hover:bg-red-950/60">
                         <span class="block text-[10px] uppercase tracking-[0.25em] text-red-500">Story</span>
-                        <span class="block pt-1 text-sm font-black text-white">故事总览</span>
+                        <span class="block pt-1 text-sm font-black text-white">故事總覽</span>
                     </a>
                 ` + storyData.items.map(s => `
                     <a href="shura.html?story=${s.sys.id}" class="block px-4 py-2 hover:bg-red-950/60 uppercase text-sm">${s.fields.brandStory || '品牌故事'}</a>
@@ -124,7 +127,7 @@
                 const siteData = await client.getEntries({ content_type: 'siteSettings', include: 1 });
                 if (siteData.items.length > 0) {
                     const fields = siteData.items[0].fields;
-                    if (fields.brandName) brandImage.src = 'https:' + fields.brandName.fields.file.url;
+                    
                     brandSlogan.textContent = 'Built for Your Own Sound';
                 }
             } catch (err) { console.error(err); }
@@ -132,23 +135,24 @@
         syncNav();
 
         const params = new URLSearchParams(window.location.search);
+        function escapeText(value) { const el = document.createElement("span"); el.textContent = value; return el.innerHTML.replaceAll('"', "&quot;"); }
         const productId = params.get('id');
 
         async function fetchDetail() {
             try {
                 const entry = await client.getEntry(productId);
                 const fields = entry.fields;
-                let imageHtml = fields.image?.map(img => `<img src="https:${img.fields.file.url}" class="w-full h-auto max-h-[600px] object-contain mb-4 bg-zinc-950">`).join('') || '';
+                let imageHtml = fields.image?.filter(img => img?.fields?.file?.url).map(img => `<img src="https:${img.fields.file.url}" class="w-full h-auto max-h-[600px] object-contain mb-4 bg-zinc-950" alt="${escapeText(fields.title)}">`).join('') || '';
 
                 document.getElementById('detail-view').innerHTML = `
                     ${imageHtml}
                     <h1 class="text-4xl font-bold mb-4 uppercase tracking-tight text-white">${fields.title}</h1>
                     <div class="w-16 h-1 bg-red-700 mb-6"></div>
-                    <p class="text-gray-300 whitespace-pre-line leading-relaxed text-lg mb-10">${fields.description || '目前没有产品说明。'}</p>
-                    <a href="shura.html" class="inline-block px-8 py-3 bg-red-700 text-white text-sm uppercase tracking-widest hover:bg-red-600 transition rounded-none">回到产品列表</a>
+                    <p class="text-gray-300 whitespace-pre-line leading-relaxed text-lg mb-10">${fields.description || '目前沒有產品說明。'}</p>
+                    <a href="shura.html" class="inline-block px-8 py-3 bg-red-700 text-white text-sm uppercase tracking-widest hover:bg-red-600 transition rounded-none">回到產品列表</a>
                 `;
             } catch (err) {
-                document.getElementById('detail-view').innerHTML = '<p class="text-red-500">产品资料载入失败。</p>';
+                document.getElementById('detail-view').innerHTML = '<p class="text-red-500">產品資料載入失敗。</p>';
             }
         }
         fetchDetail();
